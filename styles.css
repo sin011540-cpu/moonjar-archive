@@ -1175,3 +1175,61 @@ button { font: inherit; color: inherit; }
   .work-inquiry-links { width: 100%; }
   .work-inquiry-links .inquiry-link { flex: 1 1 100%; }
 }
+
+/* ==========================================================================
+   Medium note — 실물 도자기가 아닙니다 (masthead, one line KR + EN)
+   ========================================================================== */
+
+.medium-note {
+  max-width: 86ch;
+  margin: clamp(18px, 2.4vw, 28px) 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.medium-note-kr {
+  font: 400 clamp(13px, 1.05vw, 14.5px)/1.7 var(--serif);
+  letter-spacing: .01em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.medium-note-en {
+  font: italic 400 clamp(12px, .95vw, 13px)/1.6 var(--serif);
+  letter-spacing: .01em;
+  color: var(--ink-2);
+}
+
+/* ==========================================================================
+   Road & Kintsugi Signature · 20 — 안개 도로 · 금빛 킨츠기 시그니처 20
+   ========================================================================== */
+
+.road-signature {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad) clamp(40px, 5vw, 68px);
+}
+.road-signature .section-note { color: var(--ink-2); }
+
+.road-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(26px, 3vw, 44px) clamp(14px, 1.8vw, 26px);
+}
+
+.card--road .card-title { font-size: clamp(15.5px, 1.25vw, 18.5px); }
+.card--road .card-series { color: var(--ink-2); }
+.card--road .dots li { width: 10px; height: 10px; }
+
+@media (max-width: 1100px) {
+  .road-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .road-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .road-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; }
+  .card--road .card-title { font-size: 14.5px; }
+  .medium-note { padding-top: 10px; }
+}

@@ -9,8 +9,9 @@ Official web archive of the *LUNA MOON JAR ARCHIVE* and *Selected Works · 2024 
 - **Live site**: https://sin011540-cpu.github.io/moonjar-archive/
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 한정 연작, 유약(Glaze)·하늘(Sky) 두 형식
+- **Series (Road & Kintsugi Signature · 20)**: 안개 도로 · 금빛 킨츠기 시그니처 20 (v2) — NO.002 · 041 · 053 · 077 · 126–141
 - **Series (Originals)**: Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)
-- **Archived**: 30 / 500 moon jar works + 13 original paintings (updated 2026-12-25)
+- **Archived**: 30 / 500 moon jar works + 20 Road & Kintsugi Signature works + 13 original paintings (updated 2026-12-25)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
@@ -25,6 +26,35 @@ Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. /
 *LUNA MOON JAR ARCHIVE* is the official web archive of a 500-color moon jar series by Korean painter
 Shin Min-jung (LUNA). Each work pairs a four-color palette with a moon jar in one of two formats — Glaze or Sky.
 All works are numbered NO.001–NO.500; 30 finalized works are archived here.
+
+## Road & Kintsugi Signature · 20 — 안개 도로 · 금빛 킨츠기 시그니처 20 (20)
+
+NO.004 「고요의 횡단」의 안개 낀 도로 배경 그대로 위에 금빛 킨츠기 균열선을 얹은 시그니처 20점(v2, NO. / 587).
+유약(Glaze) · 조각 자개(Mosaic Nacre) · 줄자개(Linear Nacre) · 미세 크리스탈(Crystal Shimmer) 네 가지 질감을 다섯 점씩 담았다.
+메인 페이지 상단 전용 섹션(`#road-kintsugi`)에서 20점을 한눈에 보여 주며, 각 작품은 `works/road-noNNN.html` 페이지(팔레트·HEX·Private Inquiry)로 연결된다.
+
+| No. | Title | Texture · Kintsugi | Palette | Page |
+| --- | --- | --- | --- | --- |
+| NO.002 | 백자 노을 | 유약 · 금빛 킨츠기 | 백자 노을 | [works/road-no002.html](works/road-no002.html) |
+| NO.041 | 이끼의 호흡 | 조각 자개 · 금빛 킨츠기 | 이끼의 호흡 | [works/road-no041.html](works/road-no041.html) |
+| NO.053 | 파도 이슬 | 줄자개 · 금빛 킨츠기 | 파도 이슬 | [works/road-no053.html](works/road-no053.html) |
+| NO.077 | 첫 개화의 경계 | 미세 크리스탈 · 금빛 킨츠기 | 복숭아 여백 | [works/road-no077.html](works/road-no077.html) |
+| NO.126 | 겨울 항로 | 줄자개 · 금빛 킨츠기 | 윈터 네이비 실버 | [works/road-no126.html](works/road-no126.html) |
+| NO.127 | 숲의 신호 | 미세 크리스탈 · 금빛 킨츠기 | 다크 그린 시그널 오렌지 | [works/road-no127.html](works/road-no127.html) |
+| NO.128 | 낮은 여울 | 유약 · 금빛 킨츠기 | 엄버 시안 물빛 | [works/road-no128.html](works/road-no128.html) |
+| NO.129 | 한밤의 금맥 | 조각 자개 · 금빛 킨츠기 | 미드나잇 일렉트릭 골드 | [works/road-no129.html](works/road-no129.html) |
+| NO.130 | 보랏빛 여운 | 미세 크리스탈 · 금빛 킨츠기 | 블랙 바이올렛 잔광 | [works/road-no130.html](works/road-no130.html) |
+| NO.131 | 허연 숲길 | 줄자개 · 금빛 킨츠기 | 본 포레스트 | [works/road-no131.html](works/road-no131.html) |
+| NO.132 | 바위 위 주홍 | 유약 · 금빛 킨츠기 | 딥 틸 버밀리온 스톤 | [works/road-no132.html](works/road-no132.html) |
+| NO.133 | 낡은 소풍 | 조각 자개 · 금빛 킨츠기 | 아케이드 빈티지 4색 | [works/road-no133.html](works/road-no133.html) |
+| NO.134 | 붉은 조류 | 미세 크리스탈 · 금빛 킨츠기 | 크림슨 일렉트릭 틸 | [works/road-no134.html](works/road-no134.html) |
+| NO.135 | 푸른 등대 | 줄자개 · 금빛 킨츠기 | 브라이트 아주르 버밀리온 | [works/road-no135.html](works/road-no135.html) |
+| NO.136 | 녹슨 닻 | 유약 · 금빛 킨츠기 | 러스트 딥 틸 | [works/road-no136.html](works/road-no136.html) |
+| NO.137 | 강철의 밤 | 조각 자개 · 금빛 킨츠기 | 나이트 스틸 시안 | [works/road-no137.html](works/road-no137.html) |
+| NO.138 | 붉은 수평선 | 유약 · 금빛 킨츠기 | 크림슨 아주르 | [works/road-no138.html](works/road-no138.html) |
+| NO.139 | 가을 옥빛 | 줄자개 · 금빛 킨츠기 | 버밀리온 제이드 워시드 골드 | [works/road-no139.html](works/road-no139.html) |
+| NO.140 | 심해의 호박 | 미세 크리스탈 · 금빛 킨츠기 | 엄버 일렉트릭 시안 | [works/road-no140.html](works/road-no140.html) |
+| NO.141 | 늦여름의 정원 | 조각 자개 · 금빛 킨츠기 | 페이디드 피치 세이지 골드 | [works/road-no141.html](works/road-no141.html) |
 
 ## Selected Works — 대표 원화 & 2024 Acrylic Impasto (13)
 
@@ -102,16 +132,18 @@ Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점(아크릴
 ```
 index.html                    공식 아카이브 첫 화면 (Selected Works 2024 · 필터·검색·상세 모달)
 works/noNNN.html              달항아리 작품별 페이지 (canonical, Open Graph, VisualArtwork JSON-LD)
+works/road-noNNN.html         Road & Kintsugi Signature · 20 페이지 (road- 접두어 — 기존 NO. 페이지 보존)
 works/orig-feat-NN.html       대표 원화 3점 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
 works/orig-2024-NN.html       2024 원화 10점 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
 images/noNNN.jpg              1080×1350 확정본 JPEG (q88)
-images/thumb/                 600×750 썸네일 JPEG
+images/road-noNNN.jpg         Road & Kintsugi Signature · 20 JPEG (1080×1350, q88)
+images/thumb/                 600×750 썸네일 JPEG (noNNN.jpg · road-noNNN.jpg)
 images/orig/feat-NN.jpg       대표 원화 3점 JPEG (원본 해상도 유지, q90, 업스케일 없음)
 images/orig/2024-NN.jpg       2024 원화 웹 최적화 JPEG (긴 변 최대 1200px, q90)
 images/orig/thumb/            원화 썸네일 JPEG (긴 변 600px, q84)
 images/og-cover.jpg           Open Graph 대표 이미지
 app.js, styles.css            아카이브 동작·디자인
-sitemap.xml, robots.txt       총 44 URL (1 + 30 + 13)
+sitemap.xml, robots.txt       총 64 URL (1 + 30 + 20 + 13)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.
