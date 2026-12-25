@@ -189,6 +189,37 @@
     links.appendChild(ig);
     links.appendChild(th);
     box.appendChild(links);
+
+    /* 주문제작 원화 안내 — 가격 없이 옵션·제작 기간·배송·가격 별도 문의만 */
+    var cm = el('div', 'commission');
+    var cmHead = el('div', 'commission-head');
+    cmHead.appendChild(el('p', 'commission-title', '주문제작 원화 안내 · Made-to-Order Commissions'));
+    cmHead.appendChild(el('p', 'commission-lead', '아카이브 작품은 주문 접수 후 작가가 캔버스에 직접 제작합니다. 가격은 DM으로 개별 문의해 주세요.'));
+    cmHead.appendChild(el('p', 'commission-lead commission-lead--en', 'Selected works are painted to order on canvas. Pricing upon DM inquiry.'));
+    cm.appendChild(cmHead);
+    var cmGrid = el('dl', 'commission-grid');
+    var cm1 = el('div', 'commission-item');
+    cm1.appendChild(el('dt', null, '캔버스 크기 / Size'));
+    cm1.appendChild(el('dd', null, '30호 F (90.9×72.7cm) · 50호 F (116.8×91.0cm) · 100호 F (162.2×130.3cm)'));
+    var cm2 = el('div', 'commission-item');
+    cm2.appendChild(el('dt', null, '재료 · 제작 기간 / Medium & Lead Time'));
+    var cm2dd = el('dd', null, '아크릴 (Acrylic) · 2–3주');
+    cm2dd.appendChild(el('br'));
+    cm2dd.appendChild(document.createTextNode('유화 (Oil) · 4–6주'));
+    cm2.appendChild(cm2dd);
+    var cm3 = el('div', 'commission-item');
+    cm3.appendChild(el('dt', null, '배송 / Shipping'));
+    var cm3dd = el('dd', null, '국내 직배송 · 해외 지관통(Rolled Canvas) 발송 (배송 기간 별도)');
+    cm3dd.appendChild(el('span', 'commission-en', 'Domestic delivery · International shipping rolled in tube (transit time separate)'));
+    cm3.appendChild(cm3dd);
+    cmGrid.appendChild(cm1);
+    cmGrid.appendChild(cm2);
+    cmGrid.appendChild(cm3);
+    cm.appendChild(cmGrid);
+    var cmPrice = el('p', 'commission-price', '가격 별도 문의 (Instagram · Threads @lunaandthen DM)');
+    cmPrice.appendChild(el('span', 'commission-en', 'Price upon inquiry via DM'));
+    cm.appendChild(cmPrice);
+    box.appendChild(cm);
     return box;
   }
 
