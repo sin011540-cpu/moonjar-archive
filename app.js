@@ -87,7 +87,7 @@
 
   function searchBlob(w) {
     var parts = [w.num, String(w.no), w.title, w.titleEn, w.subtitle, w.subtitleEn,
-      w.series, w.seriesKr, w.mode, w.modeLabel, w.note];
+      w.series, w.seriesKr, w.mode, w.modeLabel, w.note, w.paletteName, w.textureKr, w.kintsugi];
     w.colors.forEach(function (c) {
       parts.push(c.kr, c.en, c.hex, c.hex.replace('#', ''), c.role);
     });
@@ -101,7 +101,8 @@
     cards.forEach(function (card) {
       var w = byNo[+card.getAttribute('data-no')];
       var okFilter = state.filter === 'all' ||
-        (state.filter === 'featured' ? w.featured : w.mode === state.filter);
+        (state.filter === 'featured' ? w.featured :
+         state.filter === 'road' ? !!w.isRoad : w.mode === state.filter);
       var okQuery = tokens.every(function (t) { return w._s.indexOf(t) !== -1; });
       var show = okFilter && okQuery;
       card.hidden = !show;
@@ -255,9 +256,10 @@
     /* info */
     modalInfo.textContent = '';
 
+    var edTotal = w.editionTotal || 500;
     var eyebrow = el('p', 'm-eyebrow');
     eyebrow.appendChild(el('span', null, w.num));
-    eyebrow.appendChild(el('span', null, 'Edition ' + w.num + ' / 500'));
+    eyebrow.appendChild(el('span', null, 'Edition ' + w.num + ' / ' + edTotal));
     eyebrow.appendChild(el('span', null, w.modeLabel));
     eyebrow.appendChild(el('span', null, w.series + ' · ' + w.seriesKr));
     modalInfo.appendChild(eyebrow);
@@ -266,6 +268,7 @@
     h.id = 'modal-title';
     modalInfo.appendChild(h);
     if (w.titleEn) modalInfo.appendChild(el('p', 'm-title-en', w.titleEn));
+    if (w.paletteName && w.paletteName !== w.title) modalInfo.appendChild(el('p', 'm-title-en', w.paletteName));
 
     modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
     var verse = el('blockquote', 'verse');
@@ -275,7 +278,7 @@
 
     modalInfo.appendChild(el('p', 'm-label', 'Color Index / Pigment Study'));
     var sw = el('div', 'm-swatches');
-    sw.setAttribute('aria-label', '팔레트 4색 — 클릭하면 HEX 복사');
+    sw.setAttribute('aria-label', '팔레트 ' + w.colors.length + '색 — 클릭하면 HEX 복사');
     w.colors.forEach(function (c) { sw.appendChild(buildSwatch(c)); });
     modalInfo.appendChild(sw);
 
@@ -283,7 +286,8 @@
     var legal = el('div', 'm-legal');
     legal.appendChild(el('p', 'legal-copy', DATA.copyright));
     if (w.note) legal.appendChild(el('p', 'legal-note', w.note));
-    legal.appendChild(el('p', 'legal-note', 'Archival Record — LUNA MOON JAR ARCHIVE · ' + w.num + ' / 500 · Final artwork 1080 × 1350 px'));
+    legal.appendChild(el('p', 'legal-note', w.legalLine || ('Archival Record — LUNA MOON JAR ARCHIVE · ' + w.num + ' / ' + edTotal + ' · Final artwork 1080 × 1350 px')));
+    if (w.legalNote) legal.appendChild(el('p', 'legal-note', w.legalNote));
     modalInfo.appendChild(legal);
 
     modalInfo.appendChild(buildInquiry());

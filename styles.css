@@ -1326,3 +1326,56 @@ button { font: inherit; color: inherit; }
   .card--road .card-title { font-size: 14.5px; }
   .medium-note { padding-top: 10px; }
 }
+
+/* ==========================================================================
+   Road & Kintsugi Signature · 117 — intro stats (2026-12-26)
+   ========================================================================== */
+
+.road-stats {
+  list-style: none;
+  margin: clamp(20px, 2.6vw, 32px) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.road-stats li {
+  padding: 14px 18px 15px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.road-stats li + li {
+  padding-left: 18px;
+  border-left: 1px solid var(--line);
+}
+.road-stats-k {
+  font: 500 10px/1 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.road-stats-v {
+  font: 400 clamp(15px, 1.3vw, 18px)/1.35 var(--serif);
+  color: var(--ink);
+}
+.road-stats-d {
+  font: 400 11.5px/1.55 var(--sans);
+  letter-spacing: .01em;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+.road-jump { margin: clamp(18px, 2.2vw, 26px) 0 0; }
+
+@media (max-width: 860px) {
+  .road-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .road-stats li { padding-right: 12px; }
+  .road-stats li:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .road-stats li:nth-child(4) { border-top: 1px solid var(--line); }
+}
