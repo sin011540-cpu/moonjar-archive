@@ -1,23 +1,49 @@
 # LUNA MOON JAR ARCHIVE
 
-**신민정 (LUNA) · @lunaandthen** — 달항아리 500색 컬러 아카이브 공식 웹 아카이브
-Official web archive of the *LUNA MOON JAR ARCHIVE* by **Shin Minjeong (LUNA)**, `@lunaandthen`.
+**신민정 (LUNA) · @lunaandthen** — 달항아리 500색 컬러 아카이브 & Selected Works · 2024 Acrylic Impasto 공식 웹 아카이브
+Official web archive of the *LUNA MOON JAR ARCHIVE* and *Selected Works · 2024 Acrylic Impasto* by
+**Shin Min-jung (LUNA) — Contemporary Painter & Moon Jar Archive Artist**.
+
+**Korean Contemporary Artist · Archival Color Studies & Impasto Painting**
 
 - **Live site**: https://sin011540-cpu.github.io/moonjar-archive/
-- **Artist**: 신민정 (LUNA) — [Threads @lunaandthen](https://www.threads.com/@lunaandthen)
-- **Series**: 달항아리 500색 / 125세트(세트당 4색) 한정 연작, 유약(Glaze)·하늘(Sky) 두 형식
-- **Archived**: 39 / 500 works (updated 2026-12-25)
+- **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
+- **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 한정 연작, 유약(Glaze)·하늘(Sky) 두 형식
+- **Series (Originals)**: Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)
+- **Archived**: 30 / 500 moon jar works + 10 original paintings (updated 2026-12-25)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
 
 『LUNA MOON JAR ARCHIVE』는 회화 작가 신민정(LUNA)이 달항아리에서 뽑은 500색을 125세트(세트당 네 가지 색)로
-나눠 한 점씩 완성하는 색채 연작이다. 이 저장소는 그 확정본(1080×1350)을 공개 검색과 공유를 위해 웹으로 선보이는
-공식 출처 페이지다. 모든 작품은 **NO.001~NO.500**의 번호로 관리되며, 이 사이트에는 확정된 **39점**이 수록돼 있다.
+나눠 한 점씩 완성하는 색채 연작이다. **Baekja Dalhangari (Korean Moon Jar) — Archival Color Study Series,
+Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 500)**. 이 저장소는 그 확정본(1080×1350)을
+공개 검색과 공유를 위해 웹으로 선보이는 공식 출처 페이지다. 모든 작품은 **NO.001~NO.500**의 번호로 관리되며,
+이 사이트에는 확정된 **30점**이 수록돼 있다. 횡단보도 배경 중복작 9점은 제외했고, 저작권 등록
+접수작 **NO.004 「고요의 횡단」**은 유지한다.
 
 *LUNA MOON JAR ARCHIVE* is the official web archive of a 500-color moon jar series by Korean painter
-Shin Minjeong (LUNA). Each work pairs a four-color palette with a moon jar in one of two formats — Glaze or Sky.
-All works are numbered NO.001–NO.500; 39 finalized works are archived here.
+Shin Min-jung (LUNA). Each work pairs a four-color palette with a moon jar in one of two formats — Glaze or Sky.
+All works are numbered NO.001–NO.500; 30 finalized works are archived here.
+
+## Selected Works · 2024 Acrylic Impasto (10)
+
+**Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점
+(아크릴 임파스토 8점 + 드라이플라워 혼합 매체 2점). 국문 제목·해설은 작가 원문 그대로, 영문 부제와 큐레토리얼
+노트를 병기한다. 각 작품은 한 점씩만 존재하는 원화(unique, 1 of 1)다.
+
+| No. | Title | Medium | Page |
+| --- | --- | --- | --- |
+| ORIGINAL 01 | 파도가 접히는 자리 / Where the Waves Fold | 2024 · Acrylic on canvas | [works/orig-2024-01.html](works/orig-2024-01.html) |
+| ORIGINAL 02 | 제자리를 벗어난 색들 / Colours Out of Place | 2024 · Acrylic on canvas | [works/orig-2024-02.html](works/orig-2024-02.html) |
+| ORIGINAL 03 | 수직으로 내리는 초록 / Green Falling Vertically | 2024 · Acrylic on canvas | [works/orig-2024-03.html](works/orig-2024-03.html) |
+| ORIGINAL 04 | 여백으로 흘러내린 마른 계절 / A Dry Season Spilling into White | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-04.html](works/orig-2024-04.html) |
+| ORIGINAL 05 | 돌 틈으로 번진 색 / Colour Seeping Through Stone | 2024 · Acrylic on canvas | [works/orig-2024-05.html](works/orig-2024-05.html) |
+| ORIGINAL 06 | 박제된 오후의 꽃밭 / Flowerbed of a Taxidermied Afternoon | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-06.html](works/orig-2024-06.html) |
+| ORIGINAL 07 | 검은 물길로 나뉜 지형도 / Terrain Divided by Black Channels | 2024 · Acrylic on canvas | [works/orig-2024-07.html](works/orig-2024-07.html) |
+| ORIGINAL 08 | 노랑을 버린 해바라기 / Sunflower Without Yellow | 2024 · Acrylic on canvas | [works/orig-2024-08.html](works/orig-2024-08.html) |
+| ORIGINAL 09 | 녹슨 빛이 가라앉은 밤 / Night Where Rusted Light Sinks | 2024 · Acrylic on canvas | [works/orig-2024-09.html](works/orig-2024-09.html) |
+| ORIGINAL 10 | 마른 흙에 새긴 결 / Grain Carved in Dry Earth | 2024 · Acrylic on canvas | [works/orig-2024-10.html](works/orig-2024-10.html) |
 
 ## 대표작 / Representative works
 
@@ -30,7 +56,7 @@ All works are numbered NO.001–NO.500; 39 finalized works are archived here.
 - **NO.004 「고요의 횡단」** — 한국저작권위원회 저작권 등록 접수번호 `2026-092015` (심사 중 / pending examination)
 - **NO.041 「이끼의 호흡 / Breath of Moss」** — 한국어·영문 병기 최종본(`no041_sky.png`)과 English Edition(`no041_global_en.png`) 수록
 
-## 수록 작품 / Works in this archive (39)
+## 수록 작품 / Works in this archive (30)
 
 | No. | Title | Format | Series | Page |
 | --- | --- | --- | --- | --- |
@@ -63,27 +89,21 @@ All works are numbered NO.001–NO.500; 39 finalized works are archived here.
 | NO.095 | 석탄 여백 | SKY | 겨울과 모노톤 | [works/no095.html](works/no095.html) |
 | NO.096 | 빙설 결 | GLAZE | 겨울과 모노톤 | [works/no096.html](works/no096.html) |
 | NO.097 | 먹회 달빛 | SKY | 겨울과 모노톤 | [works/no097.html](works/no097.html) |
-| NO.101 | 자정 빛 | SKY | 밤과 심해의 정적 | [works/no101.html](works/no101.html) |
-| NO.102 | 심야 노을 | GLAZE | 밤과 심해의 정적 | [works/no102.html](works/no102.html) |
-| NO.103 | 밤물 고요 | SKY | 밤과 심해의 정적 | [works/no103.html](works/no103.html) |
-| NO.104 | 흑요 하늘 | GLAZE | 밤과 심해의 정적 | [works/no104.html](works/no104.html) |
-| NO.105 | 남보라 그림자 | SKY | 밤과 심해의 정적 | [works/no105.html](works/no105.html) |
-| NO.106 | 달그늘 바람 | GLAZE | 밤과 심해의 정적 | [works/no106.html](works/no106.html) |
-| NO.107 | 안개밤 돌 | SKY | 밤과 심해의 정적 | [works/no107.html](works/no107.html) |
-| NO.108 | 잉크 안개 | GLAZE | 밤과 심해의 정적 | [works/no108.html](works/no108.html) |
-| NO.109 | 밤하늘 유약 | SKY | 밤과 심해의 정적 | [works/no109.html](works/no109.html) |
 | NO.113 | 버밀리온 이슬 | SKY | 현대 회화 포인트 | [works/no113.html](works/no113.html) |
 
 ## 구조 / Structure
 
 ```
-index.html            공식 아카이브 첫 화면 (필터·검색·상세 모달)
-works/noNNN.html      작품별 페이지 (canonical, Open Graph, VisualArtwork JSON-LD)
-images/noNNN.jpg      1080×1350 확정본 JPEG (q88)
-images/thumb/         600×750 썸네일 JPEG
-images/og-cover.jpg   Open Graph 대표 이미지
-app.js, styles.css    아카이브 동작·디자인
-sitemap.xml, robots.txt
+index.html                    공식 아카이브 첫 화면 (Selected Works 2024 · 필터·검색·상세 모달)
+works/noNNN.html              달항아리 작품별 페이지 (canonical, Open Graph, VisualArtwork JSON-LD)
+works/orig-2024-NN.html       원화 작품별 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
+images/noNNN.jpg              1080×1350 확정본 JPEG (q88)
+images/thumb/                 600×750 썸네일 JPEG
+images/orig/2024-NN.jpg       원화 웹 최적화 JPEG (긴 변 최대 1200px, q90)
+images/orig/thumb/            원화 썸네일 JPEG (긴 변 600px, q84)
+images/og-cover.jpg           Open Graph 대표 이미지
+app.js, styles.css            아카이브 동작·디자인
+sitemap.xml, robots.txt       총 41 URL (1 + 30 + 10)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.

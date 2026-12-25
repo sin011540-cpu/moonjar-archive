@@ -1,12 +1,15 @@
-/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사) */
+/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사 · Selected Works 2024) */
 (function () {
   'use strict';
 
   var dataEl = document.getElementById('archive-data');
   var DATA = dataEl ? JSON.parse(dataEl.textContent) : null;
   var WORKS = DATA ? DATA.works : [];
+  var ORIGINALS = DATA && DATA.originals ? DATA.originals : [];
   var byNo = {};
   WORKS.forEach(function (w) { byNo[w.no] = w; });
+  var origById = {};
+  ORIGINALS.forEach(function (o) { origById[o.id] = o; });
 
   function pad3(n) { return ('00' + n).slice(-3); }
   function norm(s) { return String(s == null ? '' : s).toLowerCase().normalize('NFC'); }
@@ -135,6 +138,7 @@
   var modalEditions = document.getElementById('modal-editions');
   var closeBtn = modal.querySelector('.modal-close');
   var currentNo = null;
+  var currentOrig = null;
   var lastFocus = null;
   var pushedByUs = false;
   var hideTimer = null;
@@ -168,6 +172,9 @@
   }
 
   function renderModal(w) {
+    currentOrig = null;
+    modalImg.width = 1080;
+    modalImg.height = 1350;
     modalImg.src = w.image;
     modalImg.alt = w.num + ' ' + w.title + ' — 달항아리 컬러 아카이브 (' + w.modeLabel + ')';
 
@@ -198,6 +205,7 @@
 
     var eyebrow = el('p', 'm-eyebrow');
     eyebrow.appendChild(el('span', null, w.num));
+    eyebrow.appendChild(el('span', null, 'Edition ' + w.num + ' / 500'));
     eyebrow.appendChild(el('span', null, w.modeLabel));
     eyebrow.appendChild(el('span', null, w.series + ' · ' + w.seriesKr));
     modalInfo.appendChild(eyebrow);
@@ -207,19 +215,23 @@
     modalInfo.appendChild(h);
     if (w.titleEn) modalInfo.appendChild(el('p', 'm-title-en', w.titleEn));
 
+    modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
     var verse = el('blockquote', 'verse');
     verse.appendChild(el('p', null, w.subtitle));
     if (w.subtitleEn) verse.appendChild(el('p', 'verse-en', w.subtitleEn));
     modalInfo.appendChild(verse);
 
+    modalInfo.appendChild(el('p', 'm-label', 'Color Index / Pigment Study'));
     var sw = el('div', 'm-swatches');
     sw.setAttribute('aria-label', '팔레트 4색 — 클릭하면 HEX 복사');
     w.colors.forEach(function (c) { sw.appendChild(buildSwatch(c)); });
     modalInfo.appendChild(sw);
 
+    modalInfo.appendChild(el('p', 'm-label', 'Provenance & Registration'));
     var legal = el('div', 'm-legal');
     legal.appendChild(el('p', 'legal-copy', DATA.copyright));
     if (w.note) legal.appendChild(el('p', 'legal-note', w.note));
+    legal.appendChild(el('p', 'legal-note', 'Archival Record — LUNA MOON JAR ARCHIVE · ' + w.num + ' / 500 · Final artwork 1080 × 1350 px'));
     modalInfo.appendChild(legal);
 
     var actions = el('div', 'm-actions');
@@ -227,9 +239,14 @@
     a1.href = DATA.threads;
     a1.target = '_blank';
     a1.rel = 'noopener';
+    var a1b = el('a', 'btn-ghost', 'Instagram @lunaandthen ↗');
+    if (DATA.instagram) a1b.href = DATA.instagram;
+    a1b.target = '_blank';
+    a1b.rel = 'noopener';
     var a2 = el('a', 'btn-ghost', '작품 페이지 ↗');
     a2.href = w.page;
     actions.appendChild(a1);
+    actions.appendChild(a1b);
     actions.appendChild(a2);
     modalInfo.appendChild(actions);
 
@@ -252,6 +269,81 @@
     modalInfo.scrollTop = 0;
   }
 
+  function renderOrig(o) {
+    currentNo = null;
+    modalImg.width = o.w;
+    modalImg.height = o.h;
+    modalImg.src = o.image;
+    modalImg.alt = o.num + ' 「' + o.title + '」 — ' + o.titleEn + ' (' + o.mediumLine + ')';
+
+    modalEditions.textContent = '';
+    modalEditions.hidden = true;
+
+    modalInfo.textContent = '';
+
+    var eyebrow = el('p', 'm-eyebrow');
+    eyebrow.appendChild(el('span', null, o.num));
+    eyebrow.appendChild(el('span', null, '2024'));
+    eyebrow.appendChild(el('span', null, 'Acrylic Impasto'));
+    modalInfo.appendChild(eyebrow);
+
+    var h = el('h2', 'm-title', o.title);
+    h.id = 'modal-title';
+    modalInfo.appendChild(h);
+    modalInfo.appendChild(el('p', 'm-title-en', o.titleEn));
+    modalInfo.appendChild(el('p', 'work-sub-en', o.subtitleEn));
+
+    var spec = el('dl', 'spec-list');
+    [['Medium', o.medium], ['Date', '2024'], ['Edition', 'Original work — unique (1 of 1)']].forEach(function (row) {
+      var d = el('div');
+      d.appendChild(el('dt', null, row[0]));
+      d.appendChild(el('dd', null, row[1]));
+      spec.appendChild(d);
+    });
+    modalInfo.appendChild(spec);
+
+    modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
+    var cn = el('div', 'curatorial-note');
+    cn.appendChild(el('p', 'note-kr', o.note));
+    cn.appendChild(el('p', 'note-en', o.noteEn));
+    modalInfo.appendChild(cn);
+
+    modalInfo.appendChild(el('p', 'm-label', 'Archival Record'));
+    var legal = el('div', 'm-legal');
+    legal.appendChild(el('p', 'legal-copy', DATA.copyright));
+    legal.appendChild(el('p', 'legal-note', 'Selected Works · 2024 Acrylic Impasto — ' + o.num + ' · ' + o.mediumLine));
+    modalInfo.appendChild(legal);
+
+    var actions = el('div', 'm-actions');
+    var a1 = el('a', 'btn-primary', 'Instagram @lunaandthen ↗');
+    if (DATA.instagram) a1.href = DATA.instagram;
+    a1.target = '_blank';
+    a1.rel = 'noopener';
+    var a2 = el('a', 'btn-ghost', '작품 페이지 ↗');
+    a2.href = o.page;
+    actions.appendChild(a1);
+    actions.appendChild(a2);
+    modalInfo.appendChild(actions);
+
+    var idx = ORIGINALS.indexOf(o);
+    var nav = el('div', 'm-nav');
+    var prev = el('button', null, '← 이전');
+    prev.type = 'button';
+    prev.disabled = idx <= 0;
+    prev.addEventListener('click', function () { stepOrig(-1); });
+    var pos = el('span', 'm-nav-pos', o.num + ' · ' + (idx + 1) + ' / ' + ORIGINALS.length);
+    var next = el('button', null, '다음 →');
+    next.type = 'button';
+    next.disabled = idx >= ORIGINALS.length - 1;
+    next.addEventListener('click', function () { stepOrig(1); });
+    nav.appendChild(prev);
+    nav.appendChild(pos);
+    nav.appendChild(next);
+    modalInfo.appendChild(nav);
+
+    modalInfo.scrollTop = 0;
+  }
+
   function stepWork(dir) {
     if (currentNo == null) return;
     var idx = WORKS.findIndex(function (w) { return w.no === currentNo; });
@@ -262,10 +354,17 @@
     history.replaceState({ no: t.no }, '', '#no' + pad3(t.no));
   }
 
-  function openModal(no, opts) {
-    opts = opts || {};
-    var w = byNo[no];
-    if (!w) return;
+  function stepOrig(dir) {
+    if (currentOrig == null) return;
+    var idx = ORIGINALS.findIndex(function (o) { return o.id === currentOrig; });
+    var t = ORIGINALS[idx + dir];
+    if (!t) return;
+    renderOrig(t);
+    currentOrig = t.id;
+    history.replaceState({ orig: t.id }, '', '#orig-' + t.id);
+  }
+
+  function showModalShell() {
     clearTimeout(hideTimer);
     if (modal.hidden) {
       lastFocus = document.activeElement;
@@ -275,6 +374,13 @@
       requestAnimationFrame(function () { modal.classList.add('is-open'); });
       document.body.classList.add('modal-open');
     }
+  }
+
+  function openModal(no, opts) {
+    opts = opts || {};
+    var w = byNo[no];
+    if (!w) return;
+    showModalShell();
     renderModal(w);
     currentNo = no;
     if (opts.push) {
@@ -286,11 +392,28 @@
     if (!opts.keepFocus) closeBtn.focus();
   }
 
+  function openOrig(id, opts) {
+    opts = opts || {};
+    var o = origById[id];
+    if (!o) return;
+    showModalShell();
+    renderOrig(o);
+    currentOrig = id;
+    if (opts.push) {
+      history.pushState({ orig: id }, '', '#orig-' + id);
+      pushedByUs = true;
+    } else if (opts.replace) {
+      history.replaceState({ orig: id }, '', '#orig-' + id);
+    }
+    if (!opts.keepFocus) closeBtn.focus();
+  }
+
   function hideModal() {
     if (modal.hidden) return;
     modal.classList.remove('is-open');
     document.body.classList.remove('modal-open');
     currentNo = null;
+    currentOrig = null;
     clearTimeout(hideTimer);
     hideTimer = setTimeout(function () {
       modal.hidden = true;
@@ -299,7 +422,7 @@
   }
 
   function requestClose() {
-    if (pushedByUs && history.state && history.state.no != null) {
+    if (pushedByUs && history.state && (history.state.no != null || history.state.orig != null)) {
       history.back();
     } else {
       if (location.hash) history.replaceState(null, '', location.pathname + location.search);
@@ -310,16 +433,20 @@
 
   function parseHash() {
     var m = /^#no(\d{3})$/.exec(location.hash);
-    return m ? parseInt(m[1], 10) : null;
+    if (m) return { type: 'work', no: parseInt(m[1], 10) };
+    var o = /^#orig-(2024-\d{2})$/.exec(location.hash);
+    if (o) return { type: 'orig', id: o[1] };
+    return null;
   }
 
-  /* open from cards (featured + grid); allow modified clicks to follow the link */
+  /* open from cards (featured + grid + Selected Works); allow modified clicks to follow the link */
   document.addEventListener('click', function (e) {
-    var a = e.target.closest ? e.target.closest('a.card[data-no]') : null;
+    var a = e.target.closest ? e.target.closest('a.card[data-no], a.card[data-orig]') : null;
     if (!a) return;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
-    openModal(+a.getAttribute('data-no'), { push: true });
+    if (a.hasAttribute('data-orig')) openOrig(a.getAttribute('data-orig'), { push: true });
+    else openModal(+a.getAttribute('data-no'), { push: true });
   });
 
   modal.addEventListener('click', function (e) {
@@ -335,9 +462,9 @@
       e.preventDefault();
       requestClose();
     } else if (e.key === 'ArrowLeft') {
-      stepWork(-1);
+      if (currentOrig != null) stepOrig(-1); else stepWork(-1);
     } else if (e.key === 'ArrowRight') {
-      stepWork(1);
+      if (currentOrig != null) stepOrig(1); else stepWork(1);
     } else if (e.key === 'Tab') {
       var f = modal.querySelectorAll('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
       if (!f.length) return;
@@ -348,21 +475,24 @@
   });
 
   window.addEventListener('popstate', function () {
-    var no = parseHash();
-    if (no != null && byNo[no]) {
+    var st = parseHash();
+    if (st && st.type === 'work' && byNo[st.no]) {
       pushedByUs = false;
-      if (currentNo !== no) openModal(no, { keepFocus: false });
+      if (currentNo !== st.no || currentOrig !== null) openModal(st.no, { keepFocus: false });
+    } else if (st && st.type === 'orig' && origById[st.id]) {
+      pushedByUs = false;
+      if (currentOrig !== st.id || currentNo !== null) openOrig(st.id, { keepFocus: false });
     } else {
       pushedByUs = false;
       hideModal();
     }
   });
 
-  /* deep-link: index.html#no004 */
+  /* deep-link: index.html#no004 / index.html#orig-2024-01 */
   (function () {
-    var no = parseHash();
-    if (no != null && byNo[no]) {
-      openModal(no, { keepFocus: false });
-    }
+    var st = parseHash();
+    if (!st) return;
+    if (st.type === 'work' && byNo[st.no]) openModal(st.no, { keepFocus: false });
+    else if (st.type === 'orig' && origById[st.id]) openOrig(st.id, { keepFocus: false });
   })();
 })();
