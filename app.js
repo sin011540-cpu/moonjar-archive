@@ -1,4 +1,4 @@
-/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사 · Selected Works 2024) */
+/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사 · Selected Works) */
 (function () {
   'use strict';
 
@@ -283,18 +283,22 @@
 
     var eyebrow = el('p', 'm-eyebrow');
     eyebrow.appendChild(el('span', null, o.num));
-    eyebrow.appendChild(el('span', null, '2024'));
-    eyebrow.appendChild(el('span', null, 'Acrylic Impasto'));
+    (o.eyebrowMeta || ['2024', 'Acrylic Impasto']).forEach(function (t) {
+      eyebrow.appendChild(el('span', null, t));
+    });
     modalInfo.appendChild(eyebrow);
 
     var h = el('h2', 'm-title', o.title);
     h.id = 'modal-title';
     modalInfo.appendChild(h);
     modalInfo.appendChild(el('p', 'm-title-en', o.titleEn));
-    modalInfo.appendChild(el('p', 'work-sub-en', o.subtitleEn));
+    if (o.subtitleEn) modalInfo.appendChild(el('p', 'work-sub-en', o.subtitleEn));
 
     var spec = el('dl', 'spec-list');
-    [['Medium', o.medium], ['Date', '2024'], ['Edition', 'Original work — unique (1 of 1)']].forEach(function (row) {
+    var rows = [['Medium', o.medium]];
+    if (o.year) rows.push(['Date', String(o.year)]);
+    rows.push(['Edition', 'Original work — unique (1 of 1)']);
+    rows.forEach(function (row) {
       var d = el('div');
       d.appendChild(el('dt', null, row[0]));
       d.appendChild(el('dd', null, row[1]));
@@ -305,13 +309,13 @@
     modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
     var cn = el('div', 'curatorial-note');
     cn.appendChild(el('p', 'note-kr', o.note));
-    cn.appendChild(el('p', 'note-en', o.noteEn));
+    if (o.noteEn) cn.appendChild(el('p', 'note-en', o.noteEn));
     modalInfo.appendChild(cn);
 
     modalInfo.appendChild(el('p', 'm-label', 'Archival Record'));
     var legal = el('div', 'm-legal');
     legal.appendChild(el('p', 'legal-copy', DATA.copyright));
-    legal.appendChild(el('p', 'legal-note', 'Selected Works · 2024 Acrylic Impasto — ' + o.num + ' · ' + o.mediumLine));
+    legal.appendChild(el('p', 'legal-note', o.legalLine || ('Selected Works — ' + o.num + ' · ' + o.mediumLine)));
     modalInfo.appendChild(legal);
 
     var actions = el('div', 'm-actions');
@@ -434,7 +438,7 @@
   function parseHash() {
     var m = /^#no(\d{3})$/.exec(location.hash);
     if (m) return { type: 'work', no: parseInt(m[1], 10) };
-    var o = /^#orig-(2024-\d{2})$/.exec(location.hash);
+    var o = /^#orig-([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(location.hash);
     if (o) return { type: 'orig', id: o[1] };
     return null;
   }

@@ -10,7 +10,7 @@ Official web archive of the *LUNA MOON JAR ARCHIVE* and *Selected Works · 2024 
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 한정 연작, 유약(Glaze)·하늘(Sky) 두 형식
 - **Series (Originals)**: Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)
-- **Archived**: 30 / 500 moon jar works + 10 original paintings (updated 2026-12-25)
+- **Archived**: 30 / 500 moon jar works + 13 original paintings (updated 2026-12-25)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
@@ -26,24 +26,30 @@ Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. /
 Shin Min-jung (LUNA). Each work pairs a four-color palette with a moon jar in one of two formats — Glaze or Sky.
 All works are numbered NO.001–NO.500; 30 finalized works are archived here.
 
-## Selected Works · 2024 Acrylic Impasto (10)
+## Selected Works — 대표 원화 & 2024 Acrylic Impasto (13)
 
-**Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점
-(아크릴 임파스토 8점 + 드라이플라워 혼합 매체 2점). 국문 제목·해설은 작가 원문 그대로, 영문 부제와 큐레토리얼
-노트를 병기한다. 각 작품은 한 점씩만 존재하는 원화(unique, 1 of 1)다.
+**Selected Works — Featured Original Works on Canvas** — 대표 원화 3점(침묵의 틈 · Interstice, 닫힌 정오 · Midi Clos,
+청색의 녹턴 · Nocturne en Bleu)을 최상단에 배치하고, 이어서 **Original Works — Acrylic Impasto & Mixed Media on
+Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점(아크릴 임파스토 8점 + 드라이플라워 혼합 매체 2점)을
+수록했다. 국문 제목·해설은 작가 원문 그대로이며, 2024년 원화 10점은 영문 부제와 큐레토리얼 노트를 병기한다.
+대표 원화 3점은 침묵의 틈 · 2022 · Acrylic on canvas, 닫힌 정오 · 2025 · Oil on canvas,
+청색의 녹턴 · 2025 · Oil on canvas로 표기한다. 각 작품은 한 점씩만 존재하는 원화(unique, 1 of 1)다.
 
 | No. | Title | Medium | Page |
 | --- | --- | --- | --- |
-| ORIGINAL 01 | 파도가 접히는 자리 / Where the Waves Fold | 2024 · Acrylic on canvas | [works/orig-2024-01.html](works/orig-2024-01.html) |
-| ORIGINAL 02 | 제자리를 벗어난 색들 / Colours Out of Place | 2024 · Acrylic on canvas | [works/orig-2024-02.html](works/orig-2024-02.html) |
-| ORIGINAL 03 | 수직으로 내리는 초록 / Green Falling Vertically | 2024 · Acrylic on canvas | [works/orig-2024-03.html](works/orig-2024-03.html) |
-| ORIGINAL 04 | 여백으로 흘러내린 마른 계절 / A Dry Season Spilling into White | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-04.html](works/orig-2024-04.html) |
-| ORIGINAL 05 | 돌 틈으로 번진 색 / Colour Seeping Through Stone | 2024 · Acrylic on canvas | [works/orig-2024-05.html](works/orig-2024-05.html) |
-| ORIGINAL 06 | 박제된 오후의 꽃밭 / Flowerbed of a Taxidermied Afternoon | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-06.html](works/orig-2024-06.html) |
-| ORIGINAL 07 | 검은 물길로 나뉜 지형도 / Terrain Divided by Black Channels | 2024 · Acrylic on canvas | [works/orig-2024-07.html](works/orig-2024-07.html) |
-| ORIGINAL 08 | 노랑을 버린 해바라기 / Sunflower Without Yellow | 2024 · Acrylic on canvas | [works/orig-2024-08.html](works/orig-2024-08.html) |
-| ORIGINAL 09 | 녹슨 빛이 가라앉은 밤 / Night Where Rusted Light Sinks | 2024 · Acrylic on canvas | [works/orig-2024-09.html](works/orig-2024-09.html) |
-| ORIGINAL 10 | 마른 흙에 새긴 결 / Grain Carved in Dry Earth | 2024 · Acrylic on canvas | [works/orig-2024-10.html](works/orig-2024-10.html) |
+| ORIGINAL 01 | 침묵의 틈 / Interstice | 2022 · Acrylic on canvas | [works/orig-feat-01.html](works/orig-feat-01.html) |
+| ORIGINAL 02 | 닫힌 정오 / Midi Clos | 2025 · Oil on canvas | [works/orig-feat-02.html](works/orig-feat-02.html) |
+| ORIGINAL 03 | 청색의 녹턴 / Nocturne en Bleu | 2025 · Oil on canvas | [works/orig-feat-03.html](works/orig-feat-03.html) |
+| ORIGINAL 04 | 파도가 접히는 자리 / Where the Waves Fold | 2024 · Acrylic on canvas | [works/orig-2024-01.html](works/orig-2024-01.html) |
+| ORIGINAL 05 | 제자리를 벗어난 색들 / Colours Out of Place | 2024 · Acrylic on canvas | [works/orig-2024-02.html](works/orig-2024-02.html) |
+| ORIGINAL 06 | 수직으로 내리는 초록 / Green Falling Vertically | 2024 · Acrylic on canvas | [works/orig-2024-03.html](works/orig-2024-03.html) |
+| ORIGINAL 07 | 여백으로 흘러내린 마른 계절 / A Dry Season Spilling into White | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-04.html](works/orig-2024-04.html) |
+| ORIGINAL 08 | 돌 틈으로 번진 색 / Colour Seeping Through Stone | 2024 · Acrylic on canvas | [works/orig-2024-05.html](works/orig-2024-05.html) |
+| ORIGINAL 09 | 박제된 오후의 꽃밭 / Flowerbed of a Taxidermied Afternoon | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-06.html](works/orig-2024-06.html) |
+| ORIGINAL 10 | 검은 물길로 나뉜 지형도 / Terrain Divided by Black Channels | 2024 · Acrylic on canvas | [works/orig-2024-07.html](works/orig-2024-07.html) |
+| ORIGINAL 11 | 노랑을 버린 해바라기 / Sunflower Without Yellow | 2024 · Acrylic on canvas | [works/orig-2024-08.html](works/orig-2024-08.html) |
+| ORIGINAL 12 | 녹슨 빛이 가라앉은 밤 / Night Where Rusted Light Sinks | 2024 · Acrylic on canvas | [works/orig-2024-09.html](works/orig-2024-09.html) |
+| ORIGINAL 13 | 마른 흙에 새긴 결 / Grain Carved in Dry Earth | 2024 · Acrylic on canvas | [works/orig-2024-10.html](works/orig-2024-10.html) |
 
 ## 대표작 / Representative works
 
@@ -96,14 +102,16 @@ All works are numbered NO.001–NO.500; 30 finalized works are archived here.
 ```
 index.html                    공식 아카이브 첫 화면 (Selected Works 2024 · 필터·검색·상세 모달)
 works/noNNN.html              달항아리 작품별 페이지 (canonical, Open Graph, VisualArtwork JSON-LD)
-works/orig-2024-NN.html       원화 작품별 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
+works/orig-feat-NN.html       대표 원화 3점 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
+works/orig-2024-NN.html       2024 원화 10점 페이지 (Curatorial Note, Medium, Edition, Provenance & Registration)
 images/noNNN.jpg              1080×1350 확정본 JPEG (q88)
 images/thumb/                 600×750 썸네일 JPEG
-images/orig/2024-NN.jpg       원화 웹 최적화 JPEG (긴 변 최대 1200px, q90)
+images/orig/feat-NN.jpg       대표 원화 3점 JPEG (원본 해상도 유지, q90, 업스케일 없음)
+images/orig/2024-NN.jpg       2024 원화 웹 최적화 JPEG (긴 변 최대 1200px, q90)
 images/orig/thumb/            원화 썸네일 JPEG (긴 변 600px, q84)
 images/og-cover.jpg           Open Graph 대표 이미지
 app.js, styles.css            아카이브 동작·디자인
-sitemap.xml, robots.txt       총 41 URL (1 + 30 + 10)
+sitemap.xml, robots.txt       총 44 URL (1 + 30 + 13)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.
