@@ -55,9 +55,9 @@ Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점(아크릴
 
 | No. | Title | Format | Series | Page |
 | --- | --- | --- | --- | --- |
-| NO.004 | 고요의 횡단 | GLAZE | 한국의 빛과 도자 | [works/no004.html](works/no004.html) |
+| NO.004 | 고요의 횡단 / Crossing of Stillness | GLAZE | 한국의 빛과 도자 | [works/no004.html](works/no004.html) |
 | NO.041 | 이끼의 호흡 / Breath of Moss | SKY | 정원과 마른 잎 | [works/no041.html](works/no041.html) |
-| NO.077 | 첫 개화의 경계 | GLAZE | 아침 안개와 파스텔 | [works/no077.html](works/no077.html) |
+| NO.077 | 첫 개화의 경계 / Threshold of First Bloom | GLAZE | 아침 안개와 파스텔 | [works/no077.html](works/no077.html) |
 
 - **NO.004 「고요의 횡단」** — 한국저작권위원회 저작권 등록 접수번호 `2026-092015` (심사 중 / pending examination)
 - **NO.041 「이끼의 호흡 / Breath of Moss」** — 한국어·영문 병기 최종본(`no041_sky.png`)과 English Edition(`no041_global_en.png`) 수록
@@ -68,7 +68,7 @@ Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점(아크릴
 | --- | --- | --- | --- | --- |
 | NO.002 | 백자 노을 | GLAZE | 한국의 빛과 도자 | [works/no002.html](works/no002.html) |
 | NO.003 | 먹빛 고요 | SKY | 한국의 빛과 도자 | [works/no003.html](works/no003.html) |
-| NO.004 | 고요의 횡단 | GLAZE | 한국의 빛과 도자 | [works/no004.html](works/no004.html) |
+| NO.004 | 고요의 횡단 / Crossing of Stillness | GLAZE | 한국의 빛과 도자 | [works/no004.html](works/no004.html) |
 | NO.005 | 안개 그림자 | SKY | 한국의 빛과 도자 | [works/no005.html](works/no005.html) |
 | NO.006 | 한지 바람 | GLAZE | 한국의 빛과 도자 | [works/no006.html](works/no006.html) |
 | NO.007 | 담묵 돌 | SKY | 한국의 빛과 도자 | [works/no007.html](works/no007.html) |
@@ -85,7 +85,7 @@ Canvas (2024)** — 2024년 캔버스에 그린 아크릴 원화 10점(아크릴
 | NO.041 | 이끼의 호흡 / Breath of Moss | SKY | 정원과 마른 잎 | [works/no041.html](works/no041.html) |
 | NO.053 | 파도 이슬 | GLAZE | 바다와 유리 물결 | [works/no053.html](works/no053.html) |
 | NO.065 | 황토 하늘 | SKY | 흙과 광물의 온도 | [works/no065.html](works/no065.html) |
-| NO.077 | 첫 개화의 경계 | GLAZE | 아침 안개와 파스텔 | [works/no077.html](works/no077.html) |
+| NO.077 | 첫 개화의 경계 / Threshold of First Bloom | GLAZE | 아침 안개와 파스텔 | [works/no077.html](works/no077.html) |
 | NO.089 | 서리 돌 | SKY | 겨울과 모노톤 | [works/no089.html](works/no089.html) |
 | NO.090 | 설백 안개 | GLAZE | 겨울과 모노톤 | [works/no090.html](works/no090.html) |
 | NO.091 | 차콜 유약 | SKY | 겨울과 모노톤 | [works/no091.html](works/no091.html) |
