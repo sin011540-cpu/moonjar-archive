@@ -171,6 +171,27 @@
     return b;
   }
 
+  function buildInquiry() {
+    var box = el('div', 'work-inquiry work-inquiry--modal');
+    var label = el('p', 'work-inquiry-label', '소장 · 협업 문의 ');
+    label.appendChild(el('span', null, 'Private Inquiry'));
+    box.appendChild(label);
+    box.appendChild(el('p', 'work-inquiry-terms', '작품별 소장 가능 여부·가격은 개별 문의로 안내합니다. — Private Inquiry · pricing & availability upon request.'));
+    var links = el('div', 'work-inquiry-links');
+    var ig = el('a', 'inquiry-link', 'Instagram DM @lunaandthen ↗');
+    if (DATA.instagram) ig.href = DATA.instagram;
+    ig.target = '_blank';
+    ig.rel = 'noopener';
+    var th = el('a', 'inquiry-link', 'Threads DM @lunaandthen ↗');
+    if (DATA.threads) th.href = DATA.threads;
+    th.target = '_blank';
+    th.rel = 'noopener';
+    links.appendChild(ig);
+    links.appendChild(th);
+    box.appendChild(links);
+    return box;
+  }
+
   function renderModal(w) {
     currentOrig = null;
     modalImg.width = 1080;
@@ -233,6 +254,8 @@
     if (w.note) legal.appendChild(el('p', 'legal-note', w.note));
     legal.appendChild(el('p', 'legal-note', 'Archival Record — LUNA MOON JAR ARCHIVE · ' + w.num + ' / 500 · Final artwork 1080 × 1350 px'));
     modalInfo.appendChild(legal);
+
+    modalInfo.appendChild(buildInquiry());
 
     var actions = el('div', 'm-actions');
     var a1 = el('a', 'btn-primary', 'Threads @lunaandthen ↗');
@@ -317,6 +340,8 @@
     legal.appendChild(el('p', 'legal-copy', DATA.copyright));
     legal.appendChild(el('p', 'legal-note', o.legalLine || ('Selected Works — ' + o.num + ' · ' + o.mediumLine)));
     modalInfo.appendChild(legal);
+
+    modalInfo.appendChild(buildInquiry());
 
     var actions = el('div', 'm-actions');
     var a1 = el('a', 'btn-primary', 'Instagram @lunaandthen ↗');
