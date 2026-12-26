@@ -1,46 +1,58 @@
 # LUNA MOON JAR ARCHIVE
 
-**신민정 (LUNA) · @lunaandthen** — 달항아리 500색 컬러 아카이브 & Selected Works · 2024 Acrylic Impasto 공식 웹 아카이브
-Official web archive of the *LUNA MOON JAR ARCHIVE* and *Selected Works · 2024 Acrylic Impasto* by
+**신민정 (LUNA) · @lunaandthen** — 달항아리 500색 컬러 아카이브 공식 웹 아카이브
+Official web archive of the *LUNA MOON JAR ARCHIVE* by
 **Shin Min-jung (LUNA) — Contemporary Painter & Moon Jar Archive Artist**.
 
-**Korean Contemporary Artist · Archival Color Studies & Impasto Painting**
+**Korean Contemporary Artist · Archival Color Studies & Moon Jar Painting**
 
 - **Live site**: https://sin011540-cpu.github.io/moonjar-archive/
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 연작 — Road & Kintsugi Signature 형식
-- **Series (Road & Kintsugi Signature · 117)**: 안개 도로 · 금빛 킨츠기 시그니처 117 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 97 (NO.015–153)
-- **Series (Originals)**: Selected Works — Featured Originals 3 + 2024 Acrylic Impasto 10 (13)
-- **Archived**: 달항아리 118점 (NO.004 1 + Road & Kintsugi Signature 117) + 원화 13점 = 131점 (updated 2026-12-26)
+- **Series (Road & Kintsugi Signature · 143)**: 안개 도로 · 금빛 킨츠기 시그니처 143 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153)
+- **Archived**: 도로 위 달항아리 144점 (NO.004 1 + Road & Kintsugi Signature 143) = 144점 (updated 2026-12-26)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
 
 『LUNA MOON JAR ARCHIVE』는 회화 작가 신민정(LUNA)이 달항아리에서 뽑은 500색을 125세트(세트당 네 가지 색)로
 나눠 한 점씩 완성하는 색채 연작이다. **Baekja Dalhangari (Korean Moon Jar) — Archival Color Study Series,
-Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 500)**. 이 저장소는 그 확정본(1080×1350)을
+Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 144)**. 이 저장소는 그 확정본(1080×1350)을
 공개 검색과 공유를 위해 웹으로 선보이는 공식 출처 페이지다.
 
-2026-12-26 갱신: 아카이브를 **도로·금빛 킨츠기 시그니처 달항아리** 구성으로 정리했다. 이전 버전(비-도로) 달항아리 29점
-(NO.002 · 003 · 005–014 · 027 · 028 · 040 · 041 · 053 · 065 · 077 · 089–097 · 113)은 사이트에서 제외했고(해당 번호의
-도로 버전은 `road-noNNN.html`로 수록), 도로 v3 97점(NO.015–153)을 새로 더했다. 저작권 등록 접수작
-**NO.004 「고요의 횡단」**(한국저작권위원회 접수번호 `2026-092015`)과 도로 v2 20점, 원화 13점은 그대로 보존한다.
+2026-12-26 갱신: 웹 아카이브를 **도로 위 달항아리 144점**만 남기는 구성으로 정리했다. 이전 버전(비-도로) 달항아리는
+사이트에서 제외했고(해당 번호의 도로 버전은 `road-noNNN.html`로 수록), 도로 v3 97점(NO.015–153)에 이어 남은 26점
+(NO.001 · 003 · 005–014 · 027 · 028 · 040 · 065 · 089–097 · 113)을 더해 v3 123점과 v2 20점이 됐다.
+원화 연작(캔버스 회화)은 웹 아카이브에서 페이지·이미지·섹션·데이터를 모두 제거했다.
+저작권 등록 접수작 **NO.004 「고요의 횡단」**(한국저작권위원회 접수번호 `2026-092015`)과 도로 v2 20점은 그대로 보존한다.
 
 *LUNA MOON JAR ARCHIVE* is the official web archive of a 500-color moon jar series by Korean painter
-Shin Min-jung (LUNA). As of 2026-12-26 it holds 118 moon jars — NO.004 and 117 Road & Kintsugi
-Signature studies on the misty road of NO.004 — together with 13 original paintings on canvas: 131 works.
+Shin Min-jung (LUNA). As of 2026-12-26 it holds 144 moon jars on the misty road of NO.004 — NO.004 and
+143 Road & Kintsugi Signature studies: 144 works.
 
-## Road & Kintsugi Signature · 117 — 안개 도로 · 금빛 킨츠기 시그니처 117 (20 v2 + 97 v3)
+## Road & Kintsugi Signature · 143 — 안개 도로 · 금빛 킨츠기 시그니처 143 (20 v2 + 123 v3)
 
-NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 117점.
+NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 143점.
 유약(Glaze) · 조각 자개(Mosaic Nacre) · 줄자개(Linear Nacre) · 미세 크리스탈(Crystal Shimmer) 네 가지 질감.
-v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 그대로 이어 만든 `NO.XXX / 599` 판본이다.
-메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 118점을 필터·검색·상세 모달로 본다.
+v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를 그대로 이어 만든 `NO.XXX / 599` 판본이다.
+메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 144점을 필터·검색·상세 모달로 본다.
 각 도로 작품은 `works/road-noNNN.html` 페이지(팔레트·HEX·Private Inquiry)로 연결된다.
 
 | No. | Title | Ver. | Texture · Kintsugi | Palette | Edition | Page |
 | --- | --- | --- | --- | --- | --- | --- |
+| NO.001 | 안개 낀 달항아리 | v3 | 유약 · 금빛 킨츠기 | 안개 낀 달항아리 | NO.001 / 599 | [works/road-no001.html](works/road-no001.html) |
 | NO.002 | 백자 노을 | v2 | 유약 · 금빛 킨츠기 | 백자 노을 | NO.002 / 587 | [works/road-no002.html](works/road-no002.html) |
+| NO.003 | 먹빛 고요 | v3 | 조각 자개 · 금빛 킨츠기 | 먹빛 고요 | NO.003 / 599 | [works/road-no003.html](works/road-no003.html) |
+| NO.005 | 안개 그림자 | v3 | 줄자개 · 금빛 킨츠기 | 안개 그림자 | NO.005 / 599 | [works/road-no005.html](works/road-no005.html) |
+| NO.006 | 한지 바람 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 한지 바람 | NO.006 / 599 | [works/road-no006.html](works/road-no006.html) |
+| NO.007 | 담묵 돌 | v3 | 유약 · 금빛 킨츠기 | 담묵 돌 | NO.007 / 599 | [works/road-no007.html](works/road-no007.html) |
+| NO.008 | 비취 안개 | v3 | 조각 자개 · 금빛 킨츠기 | 비취 안개 | NO.008 / 599 | [works/road-no008.html](works/road-no008.html) |
+| NO.009 | 감빛 유약 | v3 | 줄자개 · 금빛 킨츠기 | 감빛 유약 | NO.009 / 599 | [works/road-no009.html](works/road-no009.html) |
+| NO.010 | 쪽빛 이슬 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 쪽빛 이슬 | NO.010 / 599 | [works/road-no010.html](works/road-no010.html) |
+| NO.011 | 송화 실금 | v3 | 유약 · 금빛 킨츠기 | 송화 실금 | NO.011 / 599 | [works/road-no011.html](works/road-no011.html) |
+| NO.012 | 모시 물결 | v3 | 조각 자개 · 금빛 킨츠기 | 모시 물결 | NO.012 / 599 | [works/road-no012.html](works/road-no012.html) |
+| NO.013 | 젖은 계절의 틈 | v3 | 줄자개 · 금빛 킨츠기 | 젖은 계절의 틈 | NO.013 / 599 | [works/road-no013.html](works/road-no013.html) |
+| NO.014 | 석양 돌 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 석양 돌 | NO.014 / 599 | [works/road-no014.html](works/road-no014.html) |
 | NO.015 | 운하 안개 | v3 | 유약 · 금빛 킨츠기 | 운하 안개 | NO.015 / 599 | [works/road-no015.html](works/road-no015.html) |
 | NO.016 | 석회 유약 | v3 | 조각 자개 · 금빛 킨츠기 | 석회 유약 | NO.016 / 599 | [works/road-no016.html](works/road-no016.html) |
 | NO.017 | 대리석 이슬 | v3 | 줄자개 · 금빛 킨츠기 | 대리석 이슬 | NO.017 / 599 | [works/road-no017.html](works/road-no017.html) |
@@ -53,6 +65,8 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 | NO.024 | 회랑 노을 | v3 | 조각 자개 · 금빛 킨츠기 | 회랑 노을 | NO.024 / 599 | [works/road-no024.html](works/road-no024.html) |
 | NO.025 | 유리 고요 | v3 | 줄자개 · 금빛 킨츠기 | 유리 고요 | NO.025 / 599 | [works/road-no025.html](works/road-no025.html) |
 | NO.026 | 적갈 하늘 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 적갈 하늘 | NO.026 / 599 | [works/road-no026.html](works/road-no026.html) |
+| NO.027 | 여명 여백 | v3 | 유약 · 금빛 킨츠기 | 여명 여백 | NO.027 / 599 | [works/road-no027.html](works/road-no027.html) |
+| NO.028 | 어스름의 봉합 | v3 | 조각 자개 · 금빛 킨츠기 | 어스름의 봉합 | NO.028 / 599 | [works/road-no028.html](works/road-no028.html) |
 | NO.029 | 박명 달빛 | v3 | 유약 · 금빛 킨츠기 | 박명 달빛 | NO.029 / 599 | [works/road-no029.html](works/road-no029.html) |
 | NO.030 | 노을 빛 | v3 | 조각 자개 · 금빛 킨츠기 | 노을 빛 | NO.030 / 599 | [works/road-no030.html](works/road-no030.html) |
 | NO.031 | 자주 노을 | v3 | 줄자개 · 금빛 킨츠기 | 자주 노을 | NO.031 / 599 | [works/road-no031.html](works/road-no031.html) |
@@ -64,6 +78,7 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 | NO.037 | 진홍 안개 | v3 | 유약 · 금빛 킨츠기 | 진홍 안개 | NO.037 / 599 | [works/road-no037.html](works/road-no037.html) |
 | NO.038 | 남빛 유약 | v3 | 조각 자개 · 금빛 킨츠기 | 남빛 유약 | NO.038 / 599 | [works/road-no038.html](works/road-no038.html) |
 | NO.039 | 은빛 이슬 | v3 | 줄자개 · 금빛 킨츠기 | 은빛 이슬 | NO.039 / 599 | [works/road-no039.html](works/road-no039.html) |
+| NO.040 | 이끼 하늘 | v3 | 줄자개 · 금빛 킨츠기 | 이끼 하늘 | NO.040 / 599 | [works/road-no040.html](works/road-no040.html) |
 | NO.041 | 이끼의 호흡 | v2 | 조각 자개 · 금빛 킨츠기 | 이끼의 호흡 | NO.041 / 587 | [works/road-no041.html](works/road-no041.html) |
 | NO.042 | 유칼립투스 바람 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 유칼립투스 바람 | NO.042 / 599 | [works/road-no042.html](works/road-no042.html) |
 | NO.043 | 올리브 돌 | v3 | 유약 · 금빛 킨츠기 | 올리브 돌 | NO.043 / 599 | [works/road-no043.html](works/road-no043.html) |
@@ -88,6 +103,7 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 | NO.062 | 만조 하늘 | v3 | 줄자개 · 금빛 킨츠기 | 만조 하늘 | NO.062 / 599 | [works/road-no062.html](works/road-no062.html) |
 | NO.063 | 백사 그림자 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 백사 그림자 | NO.063 / 599 | [works/road-no063.html](works/road-no063.html) |
 | NO.064 | 유리 바람 | v3 | 유약 · 금빛 킨츠기 | 유리 바람 | NO.064 / 599 | [works/road-no064.html](works/road-no064.html) |
+| NO.065 | 황토 하늘 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 황토 하늘 | NO.065 / 599 | [works/road-no065.html](works/road-no065.html) |
 | NO.066 | 오커 그림자 | v3 | 조각 자개 · 금빛 킨츠기 | 오커 그림자 | NO.066 / 599 | [works/road-no066.html](works/road-no066.html) |
 | NO.067 | 엄버 바람 | v3 | 줄자개 · 금빛 킨츠기 | 엄버 바람 | NO.067 / 599 | [works/road-no067.html](works/road-no067.html) |
 | NO.068 | 시에나 돌 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 시에나 돌 | NO.068 / 599 | [works/road-no068.html](works/road-no068.html) |
@@ -111,12 +127,22 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 | NO.086 | 버터 돌 | v3 | 유약 · 금빛 킨츠기 | 버터 돌 | NO.086 / 599 | [works/road-no086.html](works/road-no086.html) |
 | NO.087 | 수국 안개 | v3 | 조각 자개 · 금빛 킨츠기 | 수국 안개 | NO.087 / 599 | [works/road-no087.html](works/road-no087.html) |
 | NO.088 | 벚꽃 유약 | v3 | 줄자개 · 금빛 킨츠기 | 벚꽃 유약 | NO.088 / 599 | [works/road-no088.html](works/road-no088.html) |
+| NO.089 | 서리 돌 | v3 | 유약 · 금빛 킨츠기 | 서리 돌 | NO.089 / 599 | [works/road-no089.html](works/road-no089.html) |
+| NO.090 | 설백 안개 | v3 | 조각 자개 · 금빛 킨츠기 | 설백 안개 | NO.090 / 599 | [works/road-no090.html](works/road-no090.html) |
+| NO.091 | 차콜 유약 | v3 | 줄자개 · 금빛 킨츠기 | 차콜 유약 | NO.091 / 599 | [works/road-no091.html](works/road-no091.html) |
+| NO.092 | 강철 이슬 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 강철 이슬 | NO.092 / 599 | [works/road-no092.html](works/road-no092.html) |
+| NO.093 | 은회 실금 | v3 | 유약 · 금빛 킨츠기 | 은회 실금 | NO.093 / 599 | [works/road-no093.html](works/road-no093.html) |
+| NO.094 | 네이비 물결 | v3 | 조각 자개 · 금빛 킨츠기 | 네이비 물결 | NO.094 / 599 | [works/road-no094.html](works/road-no094.html) |
+| NO.095 | 석탄 여백 | v3 | 줄자개 · 금빛 킨츠기 | 석탄 여백 | NO.095 / 599 | [works/road-no095.html](works/road-no095.html) |
+| NO.096 | 빙설 결 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 빙설 결 | NO.096 / 599 | [works/road-no096.html](works/road-no096.html) |
+| NO.097 | 먹회 달빛 | v3 | 유약 · 금빛 킨츠기 | 먹회 달빛 | NO.097 / 599 | [works/road-no097.html](works/road-no097.html) |
 | NO.098 | 백은 빛 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 백은 빛 | NO.098 / 599 | [works/road-no098.html](works/road-no098.html) |
 | NO.099 | 철회 노을 | v3 | 유약 · 금빛 킨츠기 | 철회 노을 | NO.099 / 599 | [works/road-no099.html](works/road-no099.html) |
 | NO.100 | 청회 고요 | v3 | 조각 자개 · 금빛 킨츠기 | 청회 고요 | NO.100 / 599 | [works/road-no100.html](works/road-no100.html) |
 | NO.110 | 그늘 이슬 | v3 | 줄자개 · 금빛 킨츠기 | 그늘 이슬 | NO.110 / 599 | [works/road-no110.html](works/road-no110.html) |
 | NO.111 | 에스프레소 실금 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 에스프레소 실금 | NO.111 / 599 | [works/road-no111.html](works/road-no111.html) |
 | NO.112 | 어둠 물결 | v3 | 유약 · 금빛 킨츠기 | 어둠 물결 | NO.112 / 599 | [works/road-no112.html](works/road-no112.html) |
+| NO.113 | 버밀리온 이슬 | v3 | 조각 자개 · 금빛 킨츠기 | 버밀리온 이슬 | NO.113 / 599 | [works/road-no113.html](works/road-no113.html) |
 | NO.114 | 코발트 실금 | v3 | 조각 자개 · 금빛 킨츠기 | 코발트 실금 | NO.114 / 599 | [works/road-no114.html](works/road-no114.html) |
 | NO.115 | 카드뮴 물결 | v3 | 줄자개 · 금빛 킨츠기 | 카드뮴 물결 | NO.115 / 599 | [works/road-no115.html](works/road-no115.html) |
 | NO.116 | 마젠타 여백 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 마젠타 여백 | NO.116 / 599 | [works/road-no116.html](works/road-no116.html) |
@@ -158,28 +184,6 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 | NO.152 | 아카이브 베이지 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 아카이브 베이지 | NO.152 / 599 | [works/road-no152.html](works/road-no152.html) |
 | NO.153 | 피치 시트론 블루 옐로우 | v3 | 유약 · 금빛 킨츠기 | 피치 시트론 블루 옐로우 | NO.153 / 599 | [works/road-no153.html](works/road-no153.html) |
 
-## Selected Works — 대표 원화 & 2024 Acrylic Impasto (13)
-
-**Selected Works — Featured Original Works on Canvas** — 대표 원화 3점(침묵의 틈 · Interstice, 닫힌 정오 · Midi Clos,
-청색의 녹턴 · Nocturne en Bleu)과 **Original Works — Acrylic Impasto & Mixed Media on Canvas (2024)** — 2024년
-캔버스에 그린 아크릴 원화 10점. 각 작품은 한 점씩만 존재하는 원화(unique, 1 of 1)다.
-
-| No. | Title | Medium | Page |
-| --- | --- | --- | --- |
-| ORIGINAL 01 | 침묵의 틈 / Interstice | 2022 · Acrylic on canvas | [works/orig-feat-01.html](works/orig-feat-01.html) |
-| ORIGINAL 02 | 닫힌 정오 / Midi Clos | 2025 · Oil on canvas | [works/orig-feat-02.html](works/orig-feat-02.html) |
-| ORIGINAL 03 | 청색의 녹턴 / Nocturne en Bleu | 2025 · Oil on canvas | [works/orig-feat-03.html](works/orig-feat-03.html) |
-| ORIGINAL 04 | 파도가 접히는 자리 / Where the Waves Fold | 2024 · Acrylic on canvas | [works/orig-2024-01.html](works/orig-2024-01.html) |
-| ORIGINAL 05 | 제자리를 벗어난 색들 / Colours Out of Place | 2024 · Acrylic on canvas | [works/orig-2024-02.html](works/orig-2024-02.html) |
-| ORIGINAL 06 | 수직으로 내리는 초록 / Green Falling Vertically | 2024 · Acrylic on canvas | [works/orig-2024-03.html](works/orig-2024-03.html) |
-| ORIGINAL 07 | 여백으로 흘러내린 마른 계절 / A Dry Season Spilling into White | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-04.html](works/orig-2024-04.html) |
-| ORIGINAL 08 | 돌 틈으로 번진 색 / Colour Seeping Through Stone | 2024 · Acrylic on canvas | [works/orig-2024-05.html](works/orig-2024-05.html) |
-| ORIGINAL 09 | 박제된 오후의 꽃밭 / Flowerbed of a Taxidermied Afternoon | 2024 · Acrylic and dried flora on canvas | [works/orig-2024-06.html](works/orig-2024-06.html) |
-| ORIGINAL 10 | 검은 물길로 나뉜 지형도 / Terrain Divided by Black Channels | 2024 · Acrylic on canvas | [works/orig-2024-07.html](works/orig-2024-07.html) |
-| ORIGINAL 11 | 노랑을 버린 해바라기 / Sunflower Without Yellow | 2024 · Acrylic on canvas | [works/orig-2024-08.html](works/orig-2024-08.html) |
-| ORIGINAL 12 | 녹슨 빛이 가라앉은 밤 / Night Where Rusted Light Sinks | 2024 · Acrylic on canvas | [works/orig-2024-09.html](works/orig-2024-09.html) |
-| ORIGINAL 13 | 마른 흙에 새긴 결 / Grain Carved in Dry Earth | 2024 · Acrylic on canvas | [works/orig-2024-10.html](works/orig-2024-10.html) |
-
 ## 대표작 / Representative works
 
 | No. | Title | Format | Page |
@@ -193,18 +197,15 @@ v2 20점은 `NO.XXX / 587` 판본, v3 97점은 NO.004의 도로 스테이지를 
 ## 구조 / Structure
 
 ```
-index.html                    공식 아카이브 첫 화면 (Road & Kintsugi Signature 안내 · 대표작 · Selected Works 13 · 필터·검색·상세 모달)
+index.html                    공식 아카이브 첫 화면 (Road & Kintsugi Signature 안내 · 대표작 · 필터·검색·상세 모달)
 works/no004.html              NO.004 「고요의 횡단」 페이지 (보존)
-works/road-noNNN.html         Road & Kintsugi Signature 페이지 117개 (v2 20 보존 + v3 97)
-works/orig-feat-NN.html       대표 원화 3점 페이지 (보존)
-works/orig-2024-NN.html       2024 원화 10점 페이지 (보존)
+works/road-noNNN.html         Road & Kintsugi Signature 페이지 143개 (v2 20 보존 + v3 123)
 images/no004.jpg              NO.004 확정본 JPEG (1080×1350, q88)
-images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 117점 (1080×1350, q88)
+images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 143점 (1080×1350, q88)
 images/thumb/                 600×750 썸네일 JPEG (no004.jpg · road-noNNN.jpg)
-images/orig/                  원화 JPEG 13점 + thumb/
-images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 131 Works · 118 Moon Jars · 13 Paintings)
-app.js, styles.css            아카이브 동작·디자인 (cache-bust 20261226a)
-sitemap.xml, robots.txt       총 132 URL (1 + 131)
+images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 144 Works · 144 Moon Jars)
+app.js, styles.css            아카이브 동작·디자인 (cache-bust 20261226b)
+sitemap.xml, robots.txt       총 145 URL (1 + 144)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.

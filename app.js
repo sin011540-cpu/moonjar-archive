@@ -1,15 +1,12 @@
-/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사 · Selected Works) */
+/* LUNA MOON JAR ARCHIVE — 아카이브 동작 (필터 · 검색 · 상세 모달 · HEX 복사) */
 (function () {
   'use strict';
 
   var dataEl = document.getElementById('archive-data');
   var DATA = dataEl ? JSON.parse(dataEl.textContent) : null;
   var WORKS = DATA ? DATA.works : [];
-  var ORIGINALS = DATA && DATA.originals ? DATA.originals : [];
   var byNo = {};
   WORKS.forEach(function (w) { byNo[w.no] = w; });
-  var origById = {};
-  ORIGINALS.forEach(function (o) { origById[o.id] = o; });
 
   function pad3(n) { return ('00' + n).slice(-3); }
   function norm(s) { return String(s == null ? '' : s).toLowerCase().normalize('NFC'); }
@@ -139,7 +136,6 @@
   var modalEditions = document.getElementById('modal-editions');
   var closeBtn = modal.querySelector('.modal-close');
   var currentNo = null;
-  var currentOrig = null;
   var lastFocus = null;
   var pushedByUs = false;
   var hideTimer = null;
@@ -225,7 +221,6 @@
   }
 
   function renderModal(w) {
-    currentOrig = null;
     modalImg.width = 1080;
     modalImg.height = 1350;
     modalImg.src = w.image;
@@ -256,7 +251,7 @@
     /* info */
     modalInfo.textContent = '';
 
-    var edTotal = w.editionTotal || 500;
+    var edTotal = w.editionTotal || total;
     var eyebrow = el('p', 'm-eyebrow');
     eyebrow.appendChild(el('span', null, w.num));
     eyebrow.appendChild(el('span', null, 'Edition ' + w.num + ' / ' + edTotal));
@@ -327,87 +322,6 @@
     modalInfo.scrollTop = 0;
   }
 
-  function renderOrig(o) {
-    currentNo = null;
-    modalImg.width = o.w;
-    modalImg.height = o.h;
-    modalImg.src = o.image;
-    modalImg.alt = o.num + ' 「' + o.title + '」 — ' + o.titleEn + ' (' + o.mediumLine + ')';
-
-    modalEditions.textContent = '';
-    modalEditions.hidden = true;
-
-    modalInfo.textContent = '';
-
-    var eyebrow = el('p', 'm-eyebrow');
-    eyebrow.appendChild(el('span', null, o.num));
-    (o.eyebrowMeta || ['2024', 'Acrylic Impasto']).forEach(function (t) {
-      eyebrow.appendChild(el('span', null, t));
-    });
-    modalInfo.appendChild(eyebrow);
-
-    var h = el('h2', 'm-title', o.title);
-    h.id = 'modal-title';
-    modalInfo.appendChild(h);
-    modalInfo.appendChild(el('p', 'm-title-en', o.titleEn));
-    if (o.subtitleEn) modalInfo.appendChild(el('p', 'work-sub-en', o.subtitleEn));
-
-    var spec = el('dl', 'spec-list');
-    var rows = [['Medium', o.medium]];
-    if (o.year) rows.push(['Date', String(o.year)]);
-    rows.push(['Edition', 'Original work — unique (1 of 1)']);
-    rows.forEach(function (row) {
-      var d = el('div');
-      d.appendChild(el('dt', null, row[0]));
-      d.appendChild(el('dd', null, row[1]));
-      spec.appendChild(d);
-    });
-    modalInfo.appendChild(spec);
-
-    modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
-    var cn = el('div', 'curatorial-note');
-    cn.appendChild(el('p', 'note-kr', o.note));
-    if (o.noteEn) cn.appendChild(el('p', 'note-en', o.noteEn));
-    modalInfo.appendChild(cn);
-
-    modalInfo.appendChild(el('p', 'm-label', 'Archival Record'));
-    var legal = el('div', 'm-legal');
-    legal.appendChild(el('p', 'legal-copy', DATA.copyright));
-    legal.appendChild(el('p', 'legal-note', o.legalLine || ('Selected Works — ' + o.num + ' · ' + o.mediumLine)));
-    modalInfo.appendChild(legal);
-
-    modalInfo.appendChild(buildInquiry());
-
-    var actions = el('div', 'm-actions');
-    var a1 = el('a', 'btn-primary', 'Instagram @lunaandthen ↗');
-    if (DATA.instagram) a1.href = DATA.instagram;
-    a1.target = '_blank';
-    a1.rel = 'noopener';
-    var a2 = el('a', 'btn-ghost', '작품 페이지 ↗');
-    a2.href = o.page;
-    actions.appendChild(a1);
-    actions.appendChild(a2);
-    modalInfo.appendChild(actions);
-
-    var idx = ORIGINALS.indexOf(o);
-    var nav = el('div', 'm-nav');
-    var prev = el('button', null, '← 이전');
-    prev.type = 'button';
-    prev.disabled = idx <= 0;
-    prev.addEventListener('click', function () { stepOrig(-1); });
-    var pos = el('span', 'm-nav-pos', o.num + ' · ' + (idx + 1) + ' / ' + ORIGINALS.length);
-    var next = el('button', null, '다음 →');
-    next.type = 'button';
-    next.disabled = idx >= ORIGINALS.length - 1;
-    next.addEventListener('click', function () { stepOrig(1); });
-    nav.appendChild(prev);
-    nav.appendChild(pos);
-    nav.appendChild(next);
-    modalInfo.appendChild(nav);
-
-    modalInfo.scrollTop = 0;
-  }
-
   function stepWork(dir) {
     if (currentNo == null) return;
     var idx = WORKS.findIndex(function (w) { return w.no === currentNo; });
@@ -416,16 +330,6 @@
     renderModal(t);
     currentNo = t.no;
     history.replaceState({ no: t.no }, '', '#no' + pad3(t.no));
-  }
-
-  function stepOrig(dir) {
-    if (currentOrig == null) return;
-    var idx = ORIGINALS.findIndex(function (o) { return o.id === currentOrig; });
-    var t = ORIGINALS[idx + dir];
-    if (!t) return;
-    renderOrig(t);
-    currentOrig = t.id;
-    history.replaceState({ orig: t.id }, '', '#orig-' + t.id);
   }
 
   function showModalShell() {
@@ -456,28 +360,11 @@
     if (!opts.keepFocus) closeBtn.focus();
   }
 
-  function openOrig(id, opts) {
-    opts = opts || {};
-    var o = origById[id];
-    if (!o) return;
-    showModalShell();
-    renderOrig(o);
-    currentOrig = id;
-    if (opts.push) {
-      history.pushState({ orig: id }, '', '#orig-' + id);
-      pushedByUs = true;
-    } else if (opts.replace) {
-      history.replaceState({ orig: id }, '', '#orig-' + id);
-    }
-    if (!opts.keepFocus) closeBtn.focus();
-  }
-
   function hideModal() {
     if (modal.hidden) return;
     modal.classList.remove('is-open');
     document.body.classList.remove('modal-open');
     currentNo = null;
-    currentOrig = null;
     clearTimeout(hideTimer);
     hideTimer = setTimeout(function () {
       modal.hidden = true;
@@ -486,7 +373,7 @@
   }
 
   function requestClose() {
-    if (pushedByUs && history.state && (history.state.no != null || history.state.orig != null)) {
+    if (pushedByUs && history.state && history.state.no != null) {
       history.back();
     } else {
       if (location.hash) history.replaceState(null, '', location.pathname + location.search);
@@ -498,19 +385,16 @@
   function parseHash() {
     var m = /^#no(\d{3})$/.exec(location.hash);
     if (m) return { type: 'work', no: parseInt(m[1], 10) };
-    var o = /^#orig-([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(location.hash);
-    if (o) return { type: 'orig', id: o[1] };
     return null;
   }
 
-  /* open from cards (featured + grid + Selected Works); allow modified clicks to follow the link */
+  /* open from cards (featured + grid); allow modified clicks to follow the link */
   document.addEventListener('click', function (e) {
-    var a = e.target.closest ? e.target.closest('a.card[data-no], a.card[data-orig]') : null;
+    var a = e.target.closest ? e.target.closest('a.card[data-no]') : null;
     if (!a) return;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
-    if (a.hasAttribute('data-orig')) openOrig(a.getAttribute('data-orig'), { push: true });
-    else openModal(+a.getAttribute('data-no'), { push: true });
+    openModal(+a.getAttribute('data-no'), { push: true });
   });
 
   modal.addEventListener('click', function (e) {
@@ -526,9 +410,9 @@
       e.preventDefault();
       requestClose();
     } else if (e.key === 'ArrowLeft') {
-      if (currentOrig != null) stepOrig(-1); else stepWork(-1);
+      stepWork(-1);
     } else if (e.key === 'ArrowRight') {
-      if (currentOrig != null) stepOrig(1); else stepWork(1);
+      stepWork(1);
     } else if (e.key === 'Tab') {
       var f = modal.querySelectorAll('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
       if (!f.length) return;
@@ -542,21 +426,17 @@
     var st = parseHash();
     if (st && st.type === 'work' && byNo[st.no]) {
       pushedByUs = false;
-      if (currentNo !== st.no || currentOrig !== null) openModal(st.no, { keepFocus: false });
-    } else if (st && st.type === 'orig' && origById[st.id]) {
-      pushedByUs = false;
-      if (currentOrig !== st.id || currentNo !== null) openOrig(st.id, { keepFocus: false });
+      if (currentNo !== st.no) openModal(st.no, { keepFocus: false });
     } else {
       pushedByUs = false;
       hideModal();
     }
   });
 
-  /* deep-link: index.html#no004 / index.html#orig-2024-01 */
+  /* deep-link: index.html#no004 */
   (function () {
     var st = parseHash();
     if (!st) return;
     if (st.type === 'work' && byNo[st.no]) openModal(st.no, { keepFocus: false });
-    else if (st.type === 'orig' && origById[st.id]) openOrig(st.id, { keepFocus: false });
   })();
 })();
