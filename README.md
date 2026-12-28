@@ -9,16 +9,24 @@ Official web archive of the *LUNA MOON JAR ARCHIVE* by
 - **Live site**: https://sin011540-cpu.github.io/moonjar-archive/
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 연작 — Road & Kintsugi Signature 형식
-- **Series (Road & Kintsugi Signature · 143)**: 안개 도로 · 금빛 킨츠기 시그니처 143 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153)
-- **Archived**: 도로 위 달항아리 144점 (NO.004 1 + Road & Kintsugi Signature 143) = 144점 (updated 2026-12-26)
+- **Series (Road & Kintsugi Signature · 145)**: 안개 도로 · 금빛 킨츠기 시그니처 145 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153) + Special 2 (NO.510–511 · 2026-12-29)
+- **Archived**: 도로 위 달항아리 146점 (NO.004 1 + Road & Kintsugi Signature 145) = 146점 (updated 2026-12-29)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
 
 『LUNA MOON JAR ARCHIVE』는 회화 작가 신민정(LUNA)이 달항아리에서 뽑은 500색을 125세트(세트당 네 가지 색)로
 나눠 한 점씩 완성하는 색채 연작이다. **Baekja Dalhangari (Korean Moon Jar) — Archival Color Study Series,
-Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 144)**. 이 저장소는 그 확정본(1080×1350)을
+Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 146)**. 이 저장소는 그 확정본을
 공개 검색과 공유를 위해 웹으로 선보이는 공식 출처 페이지다.
+
+2026-12-29 갱신: **스페셜 컬러 스터디 2점**을 더해 **도로 위 달항아리 146점**이 됐다.
+NO.510 「베리 3색 그라데이션」(베리 로즈 `#A85C7A` · 베리 바이올렛 `#8E5CA8` · 베리 앰버 `#A8825C` — 참고 색감표에 표기된 HEX)과
+NO.511 「그린 10색 패브릭 톤」(민트 `#C3D2BB` · 셀라돈 `#91AC6A` · 피스타치오 `#798A38` · 아보카도 `#5E6D1C` · 제이드 `#3C5117` ·
+모스 `#333E13` · 올리브 `#102512` · 포레스트 `#0F2E16` · 에메랄드 `#091E15` · 틸 그린 `#081C18` — 참고 그린 패브릭 색감표 이미지에서 샘플링한 대표값)이다.
+두 작품은 895×1120 px(4:5)이고 판본 표기는 `NO.XXX / 612`(기존 599색 + 베리 3색 + 그린 10색)이다.
+**NO.154–509는 356세트 Road & Kintsugi Signature 배치용으로 비워 둔다.**
+참고 색감표 원본 이미지는 비공개 보관이며 이 저장소에 올리지 않는다.
 
 2026-12-26 갱신: 웹 아카이브를 **도로 위 달항아리 144점**만 남기는 구성으로 정리했다. 이전 버전(비-도로) 달항아리는
 사이트에서 제외했고(해당 번호의 도로 버전은 `road-noNNN.html`로 수록), 도로 v3 97점(NO.015–153)에 이어 남은 26점
@@ -27,15 +35,16 @@ Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. /
 저작권 등록 접수작 **NO.004 「고요의 횡단」**(한국저작권위원회 접수번호 `2026-092015`)과 도로 v2 20점은 그대로 보존한다.
 
 *LUNA MOON JAR ARCHIVE* is the official web archive of a 500-color moon jar series by Korean painter
-Shin Min-jung (LUNA). As of 2026-12-26 it holds 144 moon jars on the misty road of NO.004 — NO.004 and
-143 Road & Kintsugi Signature studies: 144 works.
+Shin Min-jung (LUNA). As of 2026-12-29 it holds 146 moon jars on the misty road of NO.004 — NO.004 and
+145 Road & Kintsugi Signature studies: 146 works.
 
-## Road & Kintsugi Signature · 143 — 안개 도로 · 금빛 킨츠기 시그니처 143 (20 v2 + 123 v3)
+## Road & Kintsugi Signature · 145 — 안개 도로 · 금빛 킨츠기 시그니처 145 (20 v2 + 123 v3 + 2 Special 2026-12-29)
 
-NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 143점.
+NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 145점.
 유약(Glaze) · 조각 자개(Mosaic Nacre) · 줄자개(Linear Nacre) · 미세 크리스탈(Crystal Shimmer) 네 가지 질감.
-v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를 그대로 이어 만든 `NO.XXX / 599` 판본이다.
-메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 144점을 필터·검색·상세 모달로 본다.
+v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를 그대로 이어 만든 `NO.XXX / 599` 판본,
+Special 2점(NO.510–511)은 2026-12-29 참고 색감표로 만든 `NO.XXX / 612` 판본(895×1120 px)이다.
+메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 146점을 필터·검색·상세 모달로 본다.
 각 도로 작품은 `works/road-noNNN.html` 페이지(팔레트·HEX·Private Inquiry)로 연결된다.
 
 | No. | Title | Ver. | Texture · Kintsugi | Palette | Edition | Page |
@@ -183,6 +192,8 @@ v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를
 | NO.151 | 탄 라이트 탄 딥 슬레이트 | v3 | 줄자개 · 금빛 킨츠기 | 탄 라이트 탄 딥 슬레이트 | NO.151 / 599 | [works/road-no151.html](works/road-no151.html) |
 | NO.152 | 아카이브 베이지 | v3 | 미세 크리스탈 · 금빛 킨츠기 | 아카이브 베이지 | NO.152 / 599 | [works/road-no152.html](works/road-no152.html) |
 | NO.153 | 피치 시트론 블루 옐로우 | v3 | 유약 · 금빛 킨츠기 | 피치 시트론 블루 옐로우 | NO.153 / 599 | [works/road-no153.html](works/road-no153.html) |
+| NO.510 | 베리 3색 그라데이션 | Special 2026-12-29 | 유약 · 금빛 킨츠기 | 베리 로즈 · 베리 바이올렛 · 베리 앰버 | NO.510 / 612 | [works/road-no510.html](works/road-no510.html) |
+| NO.511 | 그린 10색 패브릭 톤 | Special 2026-12-29 | 유약 · 금빛 킨츠기 | 그린 패브릭 10색 | NO.511 / 612 | [works/road-no511.html](works/road-no511.html) |
 
 ## 대표작 / Representative works
 
@@ -199,13 +210,13 @@ v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를
 ```
 index.html                    공식 아카이브 첫 화면 (Road & Kintsugi Signature 안내 · 대표작 · 필터·검색·상세 모달)
 works/no004.html              NO.004 「고요의 횡단」 페이지 (보존)
-works/road-noNNN.html         Road & Kintsugi Signature 페이지 143개 (v2 20 보존 + v3 123)
+works/road-noNNN.html         Road & Kintsugi Signature 페이지 145개 (v2 20 보존 + v3 123 + Special 2)
 images/no004.jpg              NO.004 확정본 JPEG (1080×1350, q88)
-images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 143점 (1080×1350, q88)
+images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 145점 (v2·v3 1080×1350 · Special 2 895×1120, q88)
 images/thumb/                 600×750 썸네일 JPEG (no004.jpg · road-noNNN.jpg)
-images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 144 Works · 144 Moon Jars)
-app.js, styles.css            아카이브 동작·디자인 (cache-bust 20261226b)
-sitemap.xml, robots.txt       총 145 URL (1 + 144)
+images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 146 Works · 146 Moon Jars)
+app.js, styles.css            아카이브 동작·디자인 (cache-bust 20261229a)
+sitemap.xml, robots.txt       총 147 URL (1 + 146)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.
