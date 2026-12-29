@@ -6,7 +6,7 @@ Official web archive of the *LUNA MOON JAR ARCHIVE* by
 
 **Korean Contemporary Artist · Archival Color Studies & Moon Jar Painting**
 
-- **Live site**: https://sin011540-cpu.github.io/moonjar-archive/
+- **Live site**: https://lunaandthen.art/moonjar-archive/
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 연작 — Road & Kintsugi Signature 형식
 - **Series (Road & Kintsugi Signature · 146)**: 안개 도로 · 금빛 킨츠기 시그니처 146 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153) + Special 3 (NO.510–512 · 2026-12-29)
