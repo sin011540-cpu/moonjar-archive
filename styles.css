@@ -1379,3 +1379,155 @@ button { font: inherit; color: inherit; }
   }
   .road-stats li:nth-child(4) { border-top: 1px solid var(--line); }
 }
+
+/* ==========================================================================
+   Collector's Release Notice — 무료 스튜디오 오픈 알림
+   (free studio release notification only — no payment, no reservation)
+   ========================================================================== */
+
+.waitlist {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: clamp(40px, 5.4vw, 76px) var(--pad) 0;
+}
+
+.waitlist-panel {
+  padding: clamp(24px, 3.4vw, 44px);
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.waitlist-copy { max-width: 74ch; }
+
+.waitlist-lead {
+  margin: 0;
+  font: 300 clamp(20px, 2.2vw, 30px)/1.45 var(--serif);
+  letter-spacing: -.005em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.waitlist-lead-kr {
+  margin: 10px 0 0;
+  font: 300 clamp(14.5px, 1.3vw, 17.5px)/1.8 var(--sans);
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.waitlist-terms {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font: 400 clamp(12px, 1vw, 13.5px)/1.7 var(--sans);
+  letter-spacing: .01em;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.waitlist-form {
+  margin-top: clamp(20px, 2.6vw, 32px);
+  display: grid;
+  gap: 18px;
+}
+
+.waitlist-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.waitlist-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.waitlist-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  font: 500 clamp(13.5px, 1.1vw, 15px)/1.4 var(--sans);
+  letter-spacing: .01em;
+  color: var(--ink);
+}
+
+.waitlist-req,
+.waitlist-opt {
+  font: 400 10.5px/1.4 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.waitlist-label-kr {
+  font-weight: 400;
+  font-size: .92em;
+  color: var(--ink-2);
+}
+
+.waitlist-input {
+  width: 100%;
+  min-height: 54px;
+  padding: 13px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16.5px/1.4 var(--sans);
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color .2s, background .2s;
+}
+.waitlist-input::placeholder { color: var(--ink-3); opacity: 1; }
+.waitlist-input:hover { border-color: var(--ink); }
+.waitlist-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+.waitlist-select {
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231C1C1A' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+.waitlist-submit-row { margin-top: 2px; }
+
+.waitlist-submit {
+  min-height: 54px;
+  padding: 15px 28px;
+  font-size: clamp(14px, 1.15vw, 15.5px);
+  cursor: pointer;
+}
+.waitlist-submit[disabled] { opacity: .55; cursor: default; }
+
+.waitlist-status {
+  margin: 0;
+  min-height: 1.5em;
+  font: 400 13.5px/1.65 var(--sans);
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+.waitlist-status.is-ok { color: var(--ink); font-weight: 500; }
+.waitlist-status.is-err { color: #8A2B22; }
+
+.waitlist-privacy {
+  margin: 0;
+  font: 400 11.5px/1.65 var(--sans);
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+@media (max-width: 760px) {
+  .waitlist-row { grid-template-columns: 1fr; }
+  .waitlist-submit { width: 100%; }
+}
+
+@media (max-width: 420px) {
+  .waitlist-panel { padding: 20px 16px 22px; }
+}

@@ -440,3 +440,97 @@
     if (st.type === 'work' && byNo[st.no]) openModal(st.no, { keepFocus: false });
   })();
 })();
+
+/* ==========================================================================
+   Collector's Release Notice (waitlist) — free studio release notice only
+   Saves email / interested work no. / country to a write-only Supabase table
+   (public.moonjar_waitlist: anon INSERT only; SELECT/UPDATE/DELETE denied).
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var form = document.getElementById('waitlist-form');
+  if (!form) return;
+
+  var emailEl = document.getElementById('wl-email');
+  var workEl = document.getElementById('wl-work');
+  var countryEl = document.getElementById('wl-country');
+  var submitBtn = document.getElementById('wl-submit');
+  var statusEl = document.getElementById('wl-status');
+  var ENDPOINT = 'https://kfsavdcoskccfvvpencx.supabase.co/rest/v1/moonjar_waitlist';
+  var PUBLIC_KEY = 'sb_publishable_jvKzIPbXY4insTcYH3js0w_DA4BZpk8';
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var startedAt = Date.now();
+  var sending = false;
+
+  function setStatus(msg, kind) {
+    statusEl.textContent = msg;
+    statusEl.className = 'waitlist-status' + (kind ? ' is-' + kind : '');
+  }
+
+  function normalizeWorkNo(raw) {
+    var s = String(raw || '').trim().toUpperCase();
+    if (!s) return null;
+    if (/^(NO\.?\s*)?\d{1,3}$/.test(s)) {
+      var n = parseInt(s.replace(/\D/g, ''), 10);
+      return 'NO.' + ('00' + n).slice(-3);
+    }
+    return s.slice(0, 20);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+
+    var email = (emailEl.value || '').trim();
+    if (!email) {
+      setStatus('Please enter your email. · 이메일을 입력해 주세요.', 'err');
+      emailEl.focus();
+      return;
+    }
+    if (email.length > 254 || !EMAIL_RE.test(email)) {
+      setStatus('Please check your email address. · 이메일 주소를 다시 확인해 주세요.', 'err');
+      emailEl.focus();
+      return;
+    }
+    if (Date.now() - startedAt < 800) {
+      setStatus('Please try again in a moment. · 잠시 후 다시 시도해 주세요.', 'err');
+      return;
+    }
+
+    var payload = {
+      email: email,
+      work_no: normalizeWorkNo(workEl ? workEl.value : ''),
+      country: (countryEl && countryEl.value) ? countryEl.value : null
+    };
+
+    sending = true;
+    submitBtn.disabled = true;
+    setStatus('Sending… · 전송 중…', '');
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: {
+        'apikey': PUBLIC_KEY,
+        'Authorization': 'Bearer ' + PUBLIC_KEY,
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      if (res.ok) {
+        form.reset();
+        submitBtn.textContent = 'Registered · 등록 완료';
+        setStatus('Thank you — your free studio release notice is registered. · 등록되었습니다. 스튜디오 오픈 시 무료 알림을 보내 드립니다.', 'ok');
+      } else {
+        sending = false;
+        submitBtn.disabled = false;
+        setStatus('We could not register it just now. Please try again. · 지금은 등록하지 못했습니다. 잠시 후 다시 시도해 주세요.', 'err');
+      }
+    }).catch(function () {
+      sending = false;
+      submitBtn.disabled = false;
+      setStatus('Connection problem. Please try again. · 연결에 문제가 있습니다. 다시 시도해 주세요.', 'err');
+    });
+  });
+})();
