@@ -84,6 +84,7 @@
 
   function searchBlob(w) {
     var parts = [w.num, String(w.no), w.title, w.titleEn, w.subtitle, w.subtitleEn,
+      w.poem, w.poemEn,
       w.series, w.seriesKr, w.mode, w.modeLabel, w.note, w.paletteName, w.textureKr, w.kintsugi];
     w.colors.forEach(function (c) {
       parts.push(c.kr, c.en, c.hex, c.hex.replace('#', ''), c.role);
@@ -267,8 +268,9 @@
 
     modalInfo.appendChild(el('p', 'm-label', 'Curatorial Note'));
     var verse = el('blockquote', 'verse');
-    verse.appendChild(el('p', null, w.subtitle));
-    if (w.subtitleEn) verse.appendChild(el('p', 'verse-en', w.subtitleEn));
+    verse.appendChild(el('p', null, w.poem || w.subtitle));
+    if (w.poemEn) verse.appendChild(el('p', 'verse-en', w.poemEn));
+    else if (w.subtitleEn) verse.appendChild(el('p', 'verse-en', w.subtitleEn));
     modalInfo.appendChild(verse);
 
     modalInfo.appendChild(el('p', 'm-label', 'Color Index / Pigment Study'));
