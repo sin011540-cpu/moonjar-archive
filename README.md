@@ -9,28 +9,30 @@ Official web archive of the *LUNA MOON JAR ARCHIVE* by
 - **Live site**: https://lunaandthen.art/moonjar-archive/
 - **Artist**: 신민정 (LUNA) / Shin Min-jung — [Threads @lunaandthen](https://www.threads.com/@lunaandthen) · [Instagram @lunaandthen](https://www.instagram.com/lunaandthen/)
 - **Series (Moon Jar)**: 달항아리 500색 / 125세트(세트당 4색) 연작 — Road & Kintsugi Signature 형식
-- **Series (Road & Kintsugi Signature · 147)**: 안개 도로 · 금빛 킨츠기 시그니처 147 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153) + Special 4 (NO.510–513 · 2026-12-29–30)
-- **Archived**: 도로 위 달항아리 148점 (NO.004 1 + Road & Kintsugi Signature 147) = 148점 (updated 2026-12-30)
+- **Series (Road & Kintsugi Signature · 148)**: 안개 도로 · 금빛 킨츠기 시그니처 148 — v2 20 (NO.002 · 041 · 053 · 077 · 126–141) + v3 123 (NO.001–153) + Special 5 (NO.510–514 · 2026-12-29–30)
+- **Archived**: 도로 위 달항아리 149점 (NO.004 1 + Road & Kintsugi Signature 148) = 149점 (updated 2026-12-30)
 - **License**: © 2026 신민정 (LUNA) · @lunaandthen. All rights reserved.
 
 ## 이 아카이브는 / About
 
 『LUNA MOON JAR ARCHIVE』는 회화 작가 신민정(LUNA)이 달항아리에서 뽑은 500색을 125세트(세트당 네 가지 색)로
 나눠 한 점씩 완성하는 색채 연작이다. **Baekja Dalhangari (Korean Moon Jar) — Archival Color Study Series,
-Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 148)**. 이 저장소는 그 확정본을
+Gilded Fissure Motif (Kintsugi-inspired), Limited Edition Concept Archive (NO. / 149)**. 이 저장소는 그 확정본을
 공개 검색과 공유를 위해 웹으로 선보이는 공식 출처 페이지다.
 
-2026-12-30 갱신: **스페셜 스터디 4점**을 더해 **도로 위 달항아리 148점**이 됐다.
+2026-12-30 갱신: **스페셜 스터디 5점**을 더해 **도로 위 달항아리 149점**이 됐다.
 NO.510 「베리 3색 그라데이션」(베리 로즈 `#A85C7A` · 베리 바이올렛 `#8E5CA8` · 베리 앰버 `#A8825C` — 참고 색감표에 표기된 HEX)과
 NO.511 「그린 10색 패브릭 톤」(민트 `#C3D2BB` · 셀라돈 `#91AC6A` · 피스타치오 `#798A38` · 아보카도 `#5E6D1C` · 제이드 `#3C5117` ·
 모스 `#333E13` · 올리브 `#102512` · 포레스트 `#0F2E16` · 에메랄드 `#091E15` · 틸 그린 `#081C18` — 참고 그린 패브릭 색감표 이미지에서 샘플링한 대표값),
 NO.512 「고요한 데페이즈망」(Quiet Dépaysement — 속삭임 하늘 유약 `#C1C7C9` · 안개 회청 `#7B807C` · 백자 그늘 `#31342F` ·
 들꽃 양귀비 `#A96258` · 들꽃 수레국화 `#556C8E` · 벗겨진 금박 `#B48F4F` · 흰 비둘기 `#A9AEA8` — 작품 이미지에서 픽셀 샘플링한 대표값),
-그리고 NO.513 「백야몽」(White-Night Dream — 안개 유백 유약 `#D0CFC2` · 유약 그늘 `#8F8D7A` · 아스팔트 차콜 `#414D55` ·
+NO.513 「백야몽」(White-Night Dream — 안개 유백 유약 `#D0CFC2` · 유약 그늘 `#8F8D7A` · 아스팔트 차콜 `#414D55` ·
 백야 안개 `#B5BEC5` · 빛바랜 청화 `#596679` · 제비 먹청 `#47505C` · 들꽃 양귀비 `#956047` · 들꽃 수레국화 `#495973` ·
-들꽃 데이지 `#C8AA60` · 들꽃 토끼풀 `#805655` — 작품 이미지에서 픽셀 샘플링한 대표값)이다.
-네 작품은 모두 895×1120 px(4:5)이고, 판본 표기는 NO.510·511이 `NO.XXX / 612`(기존 599색 + 베리 3색 + 그린 10색), NO.512·NO.513이 `NO.XXX / 658`(2026-12-29 저녁 색 아카이브 168세트 · 658색 기준)이다.
-NO.512 「고요한 데페이즈망」과 NO.513 「백야몽」에는 민정님이 쓴 시 캡션을 원문 그대로 실었다.
+들꽃 데이지 `#C8AA60` · 들꽃 토끼풀 `#805655` — 작품 이미지에서 픽셀 샘플링한 대표값),
+그리고 NO.514 「홍연 (紅緣)」(Red Thread — 매트 그레이 `#D4CFCC` · 딥 블랙 `#000000` · 스칼렛 `#560000` ·
+미드나잇 네이비 `#0E1D28` · 앰버 `#EDA933` — 작품 하단 색상 칩 표기값)이다.
+다섯 작품 중 NO.510–513은 895×1120 px, NO.514는 1080×1350 px(4:5)이고, 판본 표기는 NO.510·511이 `NO.XXX / 612`(기존 599색 + 베리 3색 + 그린 10색), NO.512·NO.513·NO.514가 `NO.XXX / 658`(2026-12-29 저녁 색 아카이브 168세트 · 658색 기준)이다.
+NO.512 「고요한 데페이즈망」·NO.513 「백야몽」·NO.514 「홍연 (紅緣)」에는 민정님이 쓴 시 캡션을 원문 그대로 실었다.
 
 > 온기 어린 방이나 박물관에 머물러야 할 이백 년 된 백자가
 > 안개에 잠긴 빈 횡단보도 위에 툭 놓여 있다.
@@ -50,6 +52,18 @@ NO.512 「고요한 데페이즈망」과 NO.513 「백야몽」에는 민정님
 > Between them, I linger in a white-night dream.
 > © 2026 LUNA · @lunaandthen
 
+> 건너야 할 자리에 도자기가 앉아 있다.
+> 안개 속 열린 도로 한가운데, 닫힌 곡면.
+> 그 안으로 빈 식탁이 끝없이 멀어진다.
+> 붉은 옷의 여자가 관자놀이를 괴고 있다.
+> 아직 닿지 않은 쪽으로 이어진, 붉은 실 하나.
+> A jar sits where one ought to cross.
+> Inside the closed curve on an open fog road,
+> an empty table recedes without end.
+> In red, she props her temple.
+> One red thread, still stretched toward someone who never arrived.
+> © 2026 LUNA · @lunaandthen
+
 **NO.154–509는 356세트 Road & Kintsugi Signature 배치용으로 비워 둔다.**
 참고 색감표 원본 이미지는 비공개 보관이며 이 저장소에 올리지 않는다.
 
@@ -60,16 +74,16 @@ NO.512 「고요한 데페이즈망」과 NO.513 「백야몽」에는 민정님
 저작권 등록 접수작 **NO.004 「고요의 횡단」**(한국저작권위원회 접수번호 `2026-092015`)과 도로 v2 20점은 그대로 보존한다.
 
 *LUNA MOON JAR ARCHIVE* is the official web archive of a 500-color moon jar series by Korean painter
-Shin Min-jung (LUNA). As of 2026-12-30 it holds 148 moon jars on the misty road of NO.004 — NO.004 and
-147 Road & Kintsugi Signature studies: 148 works.
+Shin Min-jung (LUNA). As of 2026-12-30 it holds 149 moon jars on the misty road of NO.004 — NO.004 and
+148 Road & Kintsugi Signature studies: 149 works.
 
-## Road & Kintsugi Signature · 147 — 안개 도로 · 금빛 킨츠기 시그니처 147 (20 v2 + 123 v3 + 4 Special 2026-12-29–30)
+## Road & Kintsugi Signature · 148 — 안개 도로 · 금빛 킨츠기 시그니처 148 (20 v2 + 123 v3 + 5 Special 2026-12-29–30)
 
-NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 147점.
+NO.004 「고요의 횡단」의 안개 낀 도로 위에 달항아리를 두고 깨진 자리를 금빛 킨츠기로 이은 시그니처 148점.
 유약(Glaze) · 조각 자개(Mosaic Nacre) · 줄자개(Linear Nacre) · 미세 크리스탈(Crystal Shimmer) 네 가지 질감.
 v2 20점은 `NO.XXX / 587` 판본, v3 123점은 NO.004의 도로 스테이지를 그대로 이어 만든 `NO.XXX / 599` 판본,
-Special 4점(NO.510–513)은 2026-12-29–30 스페셜 스터디(895×1120 px)로, NO.510·511은 참고 색감표로 만든 `NO.XXX / 612` 판본, NO.512 「고요한 데페이즈망」과 NO.513 「백야몽」은 `NO.XXX / 658` 판본이다.
-메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 148점을 필터·검색·상세 모달로 본다.
+Special 5점(NO.510–514)은 2026-12-29–30 스페셜 스터디로, NO.510–513은 895×1120 px, NO.514 「홍연 (紅緣)」는 1080×1350 px다. NO.510·511은 참고 색감표로 만든 `NO.XXX / 612` 판본, NO.512 「고요한 데페이즈망」·NO.513 「백야몽」·NO.514 「홍연 (紅緣)」는 `NO.XXX / 658` 판본이다.
+메인 페이지 상단 섹션(`#road-kintsugi`)에서 구성을 안내하고, 아카이브 그리드(`#archive`)에서 149점을 필터·검색·상세 모달로 본다.
 각 도로 작품은 `works/road-noNNN.html` 페이지(팔레트·HEX·Private Inquiry)로 연결된다.
 
 | No. | Title | Ver. | Texture · Kintsugi | Palette | Edition | Page |
@@ -221,6 +235,7 @@ Special 4점(NO.510–513)은 2026-12-29–30 스페셜 스터디(895×1120 px)�
 | NO.511 | 그린 10색 패브릭 톤 | Special 2026-12-29 | 유약 · 금빛 킨츠기 | 그린 패브릭 10색 | NO.511 / 612 | [works/road-no511.html](works/road-no511.html) |
 | NO.512 | 고요한 데페이즈망 | Special 2026-12-29 | 무광 빼빠질 유약 · 들꽃 · 벗겨진 금박 · 흰 비둘기 | 속삭임 하늘 유약 · 들꽃 · 벗겨진 금박 · 흰 비둘기 | NO.512 / 658 | [works/road-no512.html](works/road-no512.html) |
 | NO.513 | 백야몽 | Special 2026-12-30 | 무채색 안갯길 · 유백 유약 · 빛바랜 청화 · 제비 · 들꽃 | 안개 유백 유약 · 빛바랜 청화 · 제비 · 들꽃 | NO.513 / 658 | [works/road-no513.html](works/road-no513.html) |
+| NO.514 | 홍연 (紅緣) | Special 2026-12-30 | 안개 도로 · 붉은 옷의 여자 · 빈 식탁 · 붉은 실 | 매트 그레이 · 딥 블랙 · 스칼렛 · 미드나잇 네이비 · 앰버 | NO.514 / 658 | [works/road-no514.html](works/road-no514.html) |
 
 ## 대표작 / Representative works
 
@@ -237,13 +252,13 @@ Special 4점(NO.510–513)은 2026-12-29–30 스페셜 스터디(895×1120 px)�
 ```
 index.html                    공식 아카이브 첫 화면 (Road & Kintsugi Signature 안내 · 대표작 · 필터·검색·상세 모달)
 works/no004.html              NO.004 「고요의 횡단」 페이지 (보존)
-works/road-noNNN.html         Road & Kintsugi Signature 페이지 147개 (v2 20 보존 + v3 123 + Special 4)
+works/road-noNNN.html         Road & Kintsugi Signature 페이지 148개 (v2 20 보존 + v3 123 + Special 5)
 images/no004.jpg              NO.004 확정본 JPEG (1080×1350, q88)
-images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 147점 (v2·v3 1080×1350 · Special 4 895×1120, q88)
+images/road-noNNN.jpg         Road & Kintsugi Signature JPEG 148점 (v2·v3 1080×1350, q88 · Special NO.510–513 895×1120, q88 · NO.514 1080×1350, q95)
 images/thumb/                 600×750 썸네일 JPEG (no004.jpg · road-noNNN.jpg)
-images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 148 Works · 148 Moon Jars)
+images/og-cover.jpg           Open Graph 대표 이미지 (1200×630 — 149 Works · 149 Moon Jars)
 app.js, styles.css            아카이브 동작·디자인 (cache-bust 20261229c)
-sitemap.xml, robots.txt       총 149 URL (1 + 148)
+sitemap.xml, robots.txt       총 150 URL (1 + 149)
 ```
 
 이 사이트는 정적 HTML/CSS/JS로만 동작하며 외부 추적·광고 스크립트를 넣지 않는다.
