@@ -29,8 +29,8 @@ NO.512 「고요한 데페이즈망」(Quiet Dépaysement — 속삭임 하늘 �
 NO.513 「백야몽」(White-Night Dream — 안개 유백 유약 `#D0CFC2` · 유약 그늘 `#8F8D7A` · 아스팔트 차콜 `#414D55` ·
 백야 안개 `#B5BEC5` · 빛바랜 청화 `#596679` · 제비 먹청 `#47505C` · 들꽃 양귀비 `#956047` · 들꽃 수레국화 `#495973` ·
 들꽃 데이지 `#C8AA60` · 들꽃 토끼풀 `#805655` — 작품 이미지에서 픽셀 샘플링한 대표값),
-그리고 NO.514 「홍연 (紅緣)」(Red Thread — 매트 그레이 `#D4CFCC` · 딥 블랙 `#000000` · 스칼렛 `#560000` ·
-미드나잇 네이비 `#0E1D28` · 앰버 `#EDA933` — 작품 하단 색상 칩 표기값)이다.
+그리고 NO.514 「홍연 (紅緣)」(Red Thread — 매트 그레이 `#D4CFCC` · 딥 블랙 `#000000` · 딥 크림슨 `#740E0B` ·
+미드나잇 네이비 `#0E1D28` · 앰버 `#EDA933` — 작품 하단 최종 색상 칩 표기값)이다.
 다섯 작품 중 NO.510–513은 895×1120 px, NO.514는 1080×1350 px(4:5)이고, 판본 표기는 NO.510·511이 `NO.XXX / 612`(기존 599색 + 베리 3색 + 그린 10색), NO.512·NO.513·NO.514가 `NO.XXX / 658`(2026-12-29 저녁 색 아카이브 168세트 · 658색 기준)이다.
 NO.512 「고요한 데페이즈망」·NO.513 「백야몽」·NO.514 「홍연 (紅緣)」에는 민정님이 쓴 시 캡션을 원문 그대로 실었다.
 
@@ -56,12 +56,12 @@ NO.512 「고요한 데페이즈망」·NO.513 「백야몽」·NO.514 「홍연
 > 안개 속 열린 도로 한가운데, 닫힌 곡면.
 > 그 안으로 빈 식탁이 끝없이 멀어진다.
 > 붉은 옷의 여자가 관자놀이를 괴고 있다.
-> 아직 닿지 않은 쪽으로 이어진, 붉은 실 하나.
-> A jar sits where one ought to cross.
-> Inside the closed curve on an open fog road,
+> 아직 닿지 않은 끝을 향해, 식탁은 혼자 길어진다.
+> A jar sits on the crossing.
+> Open fog road; inside the closed curve,
 > an empty table recedes without end.
 > In red, she props her temple.
-> One red thread, still stretched toward someone who never arrived.
+> Toward an end yet to arrive, the table lengthens alone.
 > © 2026 LUNA · @lunaandthen
 
 **NO.154–509는 356세트 Road & Kintsugi Signature 배치용으로 비워 둔다.**
@@ -235,7 +235,7 @@ Special 5점(NO.510–514)은 2026-12-29–30 스페셜 스터디로, NO.510–5
 | NO.511 | 그린 10색 패브릭 톤 | Special 2026-12-29 | 유약 · 금빛 킨츠기 | 그린 패브릭 10색 | NO.511 / 612 | [works/road-no511.html](works/road-no511.html) |
 | NO.512 | 고요한 데페이즈망 | Special 2026-12-29 | 무광 빼빠질 유약 · 들꽃 · 벗겨진 금박 · 흰 비둘기 | 속삭임 하늘 유약 · 들꽃 · 벗겨진 금박 · 흰 비둘기 | NO.512 / 658 | [works/road-no512.html](works/road-no512.html) |
 | NO.513 | 백야몽 | Special 2026-12-30 | 무채색 안갯길 · 유백 유약 · 빛바랜 청화 · 제비 · 들꽃 | 안개 유백 유약 · 빛바랜 청화 · 제비 · 들꽃 | NO.513 / 658 | [works/road-no513.html](works/road-no513.html) |
-| NO.514 | 홍연 (紅緣) | Special 2026-12-30 | 안개 도로 · 붉은 옷의 여자 · 빈 식탁 · 붉은 실 | 매트 그레이 · 딥 블랙 · 스칼렛 · 미드나잇 네이비 · 앰버 | NO.514 / 658 | [works/road-no514.html](works/road-no514.html) |
+| NO.514 | 홍연 (紅緣) | Special 2026-12-30 | 안개 도로 · 붉은 옷의 여자 · 빈 식탁 · 붉은 실 | 매트 그레이 · 딥 블랙 · 딥 크림슨 · 미드나잇 네이비 · 앰버 | NO.514 / 658 | [works/road-no514.html](works/road-no514.html) |
 
 ## 대표작 / Representative works
 
